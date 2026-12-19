@@ -3,7 +3,7 @@
 # Homepage: https://github.com/eugenescodes/adblock2mikrotik
 # License: https://github.com/eugenescodes/adblock2mikrotik/blob/main/LICENSE
 #
-# Last modified: 2026-12-19 16:38:28 UTC
+# Last modified: 2026-12-19 20:57:21 UTC
 #
 # Sources (balanced variants to minimize false positives):
 #
@@ -1190920,6 +1190920,8 @@
 10.0.0.2 adocean.pl
 10.0.0.2 ads.lemmatechnologies.com
 10.0.0.2 adsrv.wtf
+10.0.0.2 aittnhnvcxyos.website
+10.0.0.2 alhlqkqmgqqgh.online
 10.0.0.2 angelesfoldingpatsy.com
 10.0.0.2 anopportunitytost.info
 10.0.0.2 azzncoswof.com
@@ -1190929,6 +1190931,9 @@
 10.0.0.2 bbnomt3jm8rx9i.rest
 10.0.0.2 bcrjjljn52k4jxhfjn8u.rest
 10.0.0.2 belledemodins.shop
+10.0.0.2 belogeuafwfxt.website
+10.0.0.2 besourorbits.com
+10.0.0.2 blebspout.com
 10.0.0.2 bm4hkptzkn3kjn5uppr1rwmeg9jkvv3.rest
 10.0.0.2 bridgetrack.com
 10.0.0.2 bufvrxymutjwx.online
@@ -1190944,13 +1190949,18 @@
 10.0.0.2 combatschunked.com
 10.0.0.2 commission-junction.com
 10.0.0.2 cosilywambugu.com
+10.0.0.2 cowkineismal.com
 10.0.0.2 cpmbugaboo.com
+10.0.0.2 cqamfaezocuvt.space
 10.0.0.2 cqz2lftreho259mo3fttmtippy41xv4hzv.rest
 10.0.0.2 crashergamines.cyou
 10.0.0.2 daterushnow.com
+10.0.0.2 dattosbuncal.com
 10.0.0.2 dea21aeefc.com
 10.0.0.2 debugszinced.rest
+10.0.0.2 demobsrammier.com
 10.0.0.2 dismantlepenantiterrorist.com
+10.0.0.2 dkiadqshy.de
 10.0.0.2 dl-rms.com
 10.0.0.2 ds4i8a.com
 10.0.0.2 dstha9.com
@@ -1190961,11 +1190971,17 @@
 10.0.0.2 elegiseaftaba.com
 10.0.0.2 emwm88c5uoimi4j6mmbw3k8.rest
 10.0.0.2 en46lr1p73iw6l9g6fr.rest
+10.0.0.2 estuantstanze.rest
+10.0.0.2 evictstechnic.cfd
 10.0.0.2 fcv4gntntz9j9i2529pzmv3fqo8e.rest
+10.0.0.2 fcyjacktar.cyou
 10.0.0.2 ferriestaxon.com
 10.0.0.2 fq75yz8rgxw8yu4w7l34t68yu42v6.rest
 10.0.0.2 frkyhxyvwrnrl.website
+10.0.0.2 ftchowmnoomfy.website
+10.0.0.2 ftejkqxjtkgct.online
 10.0.0.2 fto94l91vh9g5ucxl6y1.rest
+10.0.0.2 furalburn.cfd
 10.0.0.2 gannett.gcion.com
 10.0.0.2 gathersguidon.qpon
 10.0.0.2 gbeo9z6zoqpn4o6orz8wlmty2mrvh.rest
@@ -1190974,14 +1190990,19 @@
 10.0.0.2 groutpwuxu631tx4hr.rest
 10.0.0.2 gtfphkejfimwz.space
 10.0.0.2 gusvoxyroosho.site
+10.0.0.2 gvkpltyjnufqe.site
 10.0.0.2 gw.foodymange.com
 10.0.0.2 gxl51cyzrzm99p1lx7om1pzvknt.rest
 10.0.0.2 h4mxqjpoph2q8fg.rest
 10.0.0.2 h76hvyk7zr531h9.rest
+10.0.0.2 haviourexordia.com
 10.0.0.2 herft8xiemep1en8pi7fk86v.rest
 10.0.0.2 hjyumtm65zzv4pc5bytjf.rest
+10.0.0.2 hrjoxchikplny.space
+10.0.0.2 htepmzjmurvsy.online
 10.0.0.2 hxrjb49hmohnp3x4ju38.rest
 10.0.0.2 i21p1x77ybno6q.rest
+10.0.0.2 ilkamaint.cyou
 10.0.0.2 imoznjl9k3n1i2ipyum85q7.rest
 10.0.0.2 invol.co
 10.0.0.2 iotl8yipwho2r1y8.rest
@@ -1190998,7 +1191019,9 @@
 10.0.0.2 klimkzuhp38rccme9h9we.rest
 10.0.0.2 ktimmewz.com
 10.0.0.2 l9k5z1zvjthlwx.rest
+10.0.0.2 liefjnpszuloq.site
 10.0.0.2 likenewvids.online
+10.0.0.2 limitybalagannod.cfd
 10.0.0.2 loessalledgierveskit.cfd
 10.0.0.2 m8kuxqtz1c31pr6w.rest
 10.0.0.2 masklink.org
@@ -1191012,13 +1191035,18 @@
 10.0.0.2 n6g47lwci7orho.rest
 10.0.0.2 nlgpbgc84e5mpv8o8o81goopqoy.rest
 10.0.0.2 noerrorwetlandsalomon.cyou
+10.0.0.2 nqvitcrts.com
 10.0.0.2 nvcirwanbsrjx.site
 10.0.0.2 o5ewhfx38586erle226q212k8241je.rest
 10.0.0.2 o6lgc879rvmzy9yb9u6i8hbm.rest
 10.0.0.2 observationtable.com
+10.0.0.2 okdzdqooiknmb.space
+10.0.0.2 omkjutyclrxeu.website
+10.0.0.2 osnuejqmmxnyp.space
 10.0.0.2 otvplm5qpngn86ctb2ct3y8mz26f.rest
 10.0.0.2 our94lrvcm3npex.rest
 10.0.0.2 overtipterrorsdites.cfd
+10.0.0.2 ovisvinyls.com
 10.0.0.2 ovmg7ekv6vktn1rno9e.rest
 10.0.0.2 oywhfvheimmdj.space
 10.0.0.2 pastedict.com
@@ -1191026,7 +1191054,10 @@
 10.0.0.2 pfk76w8wt5fttrz9y.rest
 10.0.0.2 pipsol.net
 10.0.0.2 pk8uvtbyilohjvb68.rest
+10.0.0.2 pkjslkkgkxkaf.online
+10.0.0.2 pobbydisco.com
 10.0.0.2 pointbugs.rest
+10.0.0.2 poopswreathsmalpais.cyou
 10.0.0.2 ppauvlzcsdotc.website
 10.0.0.2 prod.untd.com
 10.0.0.2 profnaivelyepulo.cfd
@@ -1191036,46 +1191067,72 @@
 10.0.0.2 qdtvdmtrlrelw.space
 10.0.0.2 qimqebsonbvvy.space
 10.0.0.2 qpkmecitnvlir.website
+10.0.0.2 r1mypwltvb6bk8n.cfd
 10.0.0.2 r95i3bxj2m5jclbqb6o47nhl5c4.rest
 10.0.0.2 razeebisons.com
 10.0.0.2 record.moonshinepartners.com
 10.0.0.2 redbugshackosabrus.cyou
+10.0.0.2 rizlcumc.de
 10.0.0.2 rnfm7ovygtil9qqjm.rest
 10.0.0.2 rpts.org
 10.0.0.2 ruinousbug.click
+10.0.0.2 rvkqlhcsmsuqo.online
 10.0.0.2 sa.entireweb.com
 10.0.0.2 sabbatsslighty.cfd
 10.0.0.2 schedulerationally.com
 10.0.0.2 sdvnalywjleyj.online
 10.0.0.2 secure.securitetotale.fr
+10.0.0.2 sgrmenjksqpcz.space
+10.0.0.2 sjhoguiyuyslb.site
+10.0.0.2 solversrivel.com
 10.0.0.2 sophomorelink.com
+10.0.0.2 soqjfcogqwfuf.online
 10.0.0.2 stvkr.com
+10.0.0.2 tcq8w7nlwrjwrnji88b8lie7i686m2m.rest
+10.0.0.2 tedserosae.click
+10.0.0.2 tennucuisine.com
+10.0.0.2 tergalogreishburiti.cfd
 10.0.0.2 timsef.com
 10.0.0.2 tiozg2jyhbhlz949r86mnek.rest
+10.0.0.2 tjeljujyylkfz.website
 10.0.0.2 tjuiriiscwgnl.space
 10.0.0.2 tkytthdefsrmf.online
 10.0.0.2 tpmr.com
 10.0.0.2 trakaff.net
+10.0.0.2 tsyzqyazazxgz.online
 10.0.0.2 tvnaomrbpjdyl.space
+10.0.0.2 twmjhcrcvqlzk.website
+10.0.0.2 tzixoexbdcdyo.site
 10.0.0.2 tzngxxrcjym1pxll.rest
 10.0.0.2 u5wv4flj85o5kx3.rest
+10.0.0.2 umberedbleaunt.click
 10.0.0.2 undimpintidbugseed.cyou
 10.0.0.2 uoayvkhgccupw.site
+10.0.0.2 uwmyfhgfkrofz.online
 10.0.0.2 v57ujb9puiy3mcg7y48etyk9c.rest
 10.0.0.2 v8tzeu2ocv8wpl9kv11x.rest
 10.0.0.2 vfcc8uc3m1mpmt6.rest
+10.0.0.2 viczophqgrwzr.online
+10.0.0.2 vyfxtgtvvfrcf.website
 10.0.0.2 w88kwcuyxm4t8o87z8x.rest
 10.0.0.2 warmupposaune.com
+10.0.0.2 wedrillock.cyou
 10.0.0.2 wolf-327b.com
+10.0.0.2 wshsqfvdoplsl.website
+10.0.0.2 wwkvhmseadbdo.site
 10.0.0.2 xazafvbmicmi.com
 10.0.0.2 xj4ig2qrxvcg2p7wou6b.cfd
 10.0.0.2 xt4qvilkevo2u5h3m6.rest
+10.0.0.2 xuxctmnqyhemqt.com
 10.0.0.2 yc2gn9ctbvweqn6qehp.rest
+10.0.0.2 ydjyolfomcgnn.online
 10.0.0.2 yjorrx61773427jni5n99z6pt7fyiz68ewyipvk.rest
+10.0.0.2 yngzrdkahgorz.space
 10.0.0.2 yocljobbkffhf.site
 10.0.0.2 yr4eqxh5y4u3yc.rest
 10.0.0.2 z3pjy4pj6gev1r3.rest
 10.0.0.2 zgo964pmx5r5kh6f.rest
+10.0.0.2 zjdzkzkt.com
 10.0.0.2 adblockermax.com
 10.0.0.2 bbmoe.com
 10.0.0.2 byethost41.net
@@ -1191837,6 +1191894,7 @@
 10.0.0.2 apeorganics.com
 10.0.0.2 barqueue.com
 10.0.0.2 bastingart.com
+10.0.0.2 bestcaradvice.com
 10.0.0.2 bigworldfashion.com
 10.0.0.2 blackbelted.com
 10.0.0.2 bluelionlabs.net
@@ -1191849,6 +1191907,7 @@
 10.0.0.2 coralcranes.com
 10.0.0.2 couponrail.com
 10.0.0.2 cuddlylab.com
+10.0.0.2 darkmeteor.com
 10.0.0.2 dataconsumed.com
 10.0.0.2 detailmgr.com
 10.0.0.2 digithalo.com
@@ -1196800,7 +1196859,7 @@
 10.0.0.2 a4.overclockers.ua
 10.0.0.2 novunu.football-plyus.net
 
-# Converted 117582 rules from this source
+# Converted 117641 rules from this source
 
 
-# Total unique domains: 1196756
+# Total unique domains: 1196815
