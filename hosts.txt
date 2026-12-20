@@ -3,7 +3,7 @@
 # Homepage: https://github.com/eugenescodes/adblock2mikrotik
 # License: https://github.com/eugenescodes/adblock2mikrotik/blob/main/LICENSE
 #
-# Last modified: 2026-12-20 16:57:28 UTC
+# Last modified: 2026-12-20 21:12:26 UTC
 #
 # Sources (balanced variants to minimize false positives):
 #
@@ -1092271,7 +1092271,6 @@
 10.0.0.2 0c2bddd1f6.com
 10.0.0.2 0i.sh-cdn.com
 10.0.0.2 0l34c7sqy.com
-10.0.0.2 0torrent.com
 10.0.0.2 0x2jt61f3l.com
 10.0.0.2 1.2bmr479661gkrqwnejxfxg.cyou
 10.0.0.2 1.fmt33wzu8lceb196.cyou
@@ -1093669,7 +1093668,6 @@
 10.0.0.2 cougar.augmentedmindapp.com
 10.0.0.2 cougar.wzulfikar.com
 10.0.0.2 counter.fateback.com
-10.0.0.2 counter.monkeybanana3.com
 10.0.0.2 coxssmaugtfgmt.com
 10.0.0.2 coyote.gnx.cloud
 10.0.0.2 coyote.pbnbuilds.com
@@ -1095889,7 +1095887,6 @@
 10.0.0.2 nice.tranny.one
 10.0.0.2 nifracomtra.com
 10.0.0.2 nikporn.tubeclicks.com
-10.0.0.2 ninetyfitful.com
 10.0.0.2 nip6mgvw1otkz6.rest
 10.0.0.2 niralkosvoq.in
 10.0.0.2 nirxfdbvj.com
@@ -1096166,7 +1096163,6 @@
 10.0.0.2 ox.mequoda.com
 10.0.0.2 ox8.topsexhdvideos.com
 10.0.0.2 oxlueigiwmyxh.com
-10.0.0.2 oxrbqlmvlynmu.website
 10.0.0.2 oxtfutsu.in
 10.0.0.2 ozclmgmwkial.com
 10.0.0.2 ozonemedia.com
@@ -1098149,7 +1098145,6 @@
 10.0.0.2 ub1cn.k7ro9c5hf22tgjw7.cyou
 10.0.0.2 ubcvtnxiaah.com
 10.0.0.2 ubidbqcbb.com
-10.0.0.2 ubjtmyhxajetb.website
 10.0.0.2 ublxx2.7cq4lpwe47p7c4y.cyou
 10.0.0.2 ubogicetmixgdl.com
 10.0.0.2 uboiujkzwbp.com
@@ -1099648,7 +1099643,7 @@
 10.0.0.2 zzpxknprnbspz.com
 10.0.0.2 zztcrnayqaj.com
 
-# Converted 7385 rules from this source
+# Converted 7380 rules from this source
 
 
 # Source: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
@@ -1103212,6 +1103207,7 @@
 10.0.0.2 jg.wensixuetang.com
 10.0.0.2 tracker.idocdn.com
 10.0.0.2 adsmetadata.mobileadexchange.net
+10.0.0.2 counter.monkeybanana3.com
 10.0.0.2 tk.promit.ru
 10.0.0.2 ck.ncclick.co.kr
 10.0.0.2 jtracking.lulusoft.com
@@ -1211522,6 +1211518,7 @@
 10.0.0.2 25k34jwo5fpc6mw5731.rest
 10.0.0.2 2759c90491.com
 10.0.0.2 2unhqt28xzu2ntoux6qn537e.rest
+10.0.0.2 32i45wr1r4v6qhrhyuxvkm7uz5xfu.cfd
 10.0.0.2 3696a16444.com
 10.0.0.2 37b3eaaf9a.com
 10.0.0.2 3blu8ju2n653hz4uh3u.rest
@@ -1211551,15 +1211548,19 @@
 10.0.0.2 ads.lemmatechnologies.com
 10.0.0.2 adsrv.wtf
 10.0.0.2 afddnrtqjixxq.space
+10.0.0.2 agfejaexljwga.site
 10.0.0.2 angelesfoldingpatsy.com
 10.0.0.2 anopportunitytost.info
 10.0.0.2 aoprnvcldvvhh.website
 10.0.0.2 aowzxgzhijhoo.website
+10.0.0.2 aoxsrfvveeota.online
+10.0.0.2 ashilyrecipes.rest
 10.0.0.2 azzncoswof.com
 10.0.0.2 b2mfnihikmoz55.rest
 10.0.0.2 b4vpt68r8pzk3rhvvix7z.rest
 10.0.0.2 bb9mbu36h9ikwg.rest
 10.0.0.2 bbnomt3jm8rx9i.rest
+10.0.0.2 bcoxzgmeaivqu.website
 10.0.0.2 bcrjjljn52k4jxhfjn8u.rest
 10.0.0.2 belledemodins.shop
 10.0.0.2 bfazufjxdghdt.website
@@ -1211567,8 +1211568,11 @@
 10.0.0.2 biikozklqlnpp.online
 10.0.0.2 bjjipyreqzlnh.website
 10.0.0.2 bm4hkptzkn3kjn5uppr1rwmeg9jkvv3.rest
+10.0.0.2 bokibugilubivo.com
+10.0.0.2 boskhelper.cfd
 10.0.0.2 bridgetrack.com
 10.0.0.2 brilllantsdates.net
+10.0.0.2 btmfmxyaqusyv.site
 10.0.0.2 bufvrxymutjwx.online
 10.0.0.2 bugalaeddied.com
 10.0.0.2 buggedsnuggly.com
@@ -1211581,10 +1211585,13 @@
 10.0.0.2 bzdeifawlsewo.website
 10.0.0.2 cbffbkhtzzpqb.website
 10.0.0.2 cc-dt.com
+10.0.0.2 ccvyaeinrfgbo.website
 10.0.0.2 chknuoweavvnm.website
+10.0.0.2 choulechakar.com
 10.0.0.2 claim-reward.vidox.net
 10.0.0.2 clprr.com
 10.0.0.2 cnxuihheghjhq.website
+10.0.0.2 comlindef.cyou
 10.0.0.2 commission-junction.com
 10.0.0.2 cosilywambugu.com
 10.0.0.2 cpmbugaboo.com
@@ -1211598,10 +1211605,13 @@
 10.0.0.2 dgfhbrymojswl.website
 10.0.0.2 dismantlepenantiterrorist.com
 10.0.0.2 dl-rms.com
+10.0.0.2 doblqsnahfzsr.space
 10.0.0.2 dpugrgzpwcrdi.website
+10.0.0.2 drbwaqmjzeomt.site
 10.0.0.2 ds4i8a.com
 10.0.0.2 dskkza.com
 10.0.0.2 dstha9.com
+10.0.0.2 dvblzvhbsdrwr.website
 10.0.0.2 e7d104c4f5.com
 10.0.0.2 e86ee537fe.com
 10.0.0.2 edtlwttairkkn.online
@@ -1211613,15 +1211623,19 @@
 10.0.0.2 ewcipwzjnfgoe.website
 10.0.0.2 fcnyexlycrtzz.website
 10.0.0.2 fcv4gntntz9j9i2529pzmv3fqo8e.rest
+10.0.0.2 fibbedintines.com
+10.0.0.2 fistedbecuiba.com
 10.0.0.2 fkqgtiebqzxaf.website
 10.0.0.2 fq75yz8rgxw8yu4w7l34t68yu42v6.rest
 10.0.0.2 frkyhxyvwrnrl.website
 10.0.0.2 fsvpcxcjumaoe.website
 10.0.0.2 fto94l91vh9g5ucxl6y1.rest
+10.0.0.2 fvgrxersqkeyp.site
 10.0.0.2 gannett.gcion.com
 10.0.0.2 gathersguidon.qpon
 10.0.0.2 gbeo9z6zoqpn4o6orz8wlmty2mrvh.rest
 10.0.0.2 gcwjzmskqecmt.space
+10.0.0.2 gfvdmiqufwwxo.site
 10.0.0.2 glyhldvqiaive.online
 10.0.0.2 gnwevnvnczmzm.online
 10.0.0.2 gotrackier.com
@@ -1211630,10 +1211644,13 @@
 10.0.0.2 gtfphkejfimwz.space
 10.0.0.2 gusvoxyroosho.site
 10.0.0.2 gw.foodymange.com
+10.0.0.2 gwqqrqqpupvvm.site
 10.0.0.2 gwrsyyrghwnuo.space
 10.0.0.2 gxl51cyzrzm99p1lx7om1pzvknt.rest
+10.0.0.2 gzselqjfidfow.site
 10.0.0.2 h4mxqjpoph2q8fg.rest
 10.0.0.2 h76hvyk7zr531h9.rest
+10.0.0.2 hatrackneutralfrenzy.cyou
 10.0.0.2 herft8xiemep1en8pi7fk86v.rest
 10.0.0.2 hexltentyos.com
 10.0.0.2 hfzwseqpoxzvi.online
@@ -1211645,8 +1211662,11 @@
 10.0.0.2 hxrjb49hmohnp3x4ju38.rest
 10.0.0.2 i21p1x77ybno6q.rest
 10.0.0.2 ifabpvyydoimk.website
+10.0.0.2 ifjozxkophwco.website
 10.0.0.2 ifrbfvevvkumw.site
 10.0.0.2 imoznjl9k3n1i2ipyum85q7.rest
+10.0.0.2 imtlqjkizkswx.site
+10.0.0.2 invhckqnhdbci.online
 10.0.0.2 invol.co
 10.0.0.2 iotl8yipwho2r1y8.rest
 10.0.0.2 istnqoiknqift.website
@@ -1211656,6 +1211676,7 @@
 10.0.0.2 jbvfuzvjvte75x.rest
 10.0.0.2 jezjwauhqqvor.site
 10.0.0.2 jfezwogpa.com
+10.0.0.2 jfiorqwpim.de
 10.0.0.2 jfkxl3cpc366o6r7lx3crh84ng.rest
 10.0.0.2 jieqgtonpnxgvx.com
 10.0.0.2 jinniespottagy.com
@@ -1211663,6 +1211684,7 @@
 10.0.0.2 jtzrlkngfcxwi.website
 10.0.0.2 justservingfiles.net
 10.0.0.2 jxkfjhudlupxf.website
+10.0.0.2 jyfokynyguhama.com
 10.0.0.2 k1eei389elkn5vjhm8ln.rest
 10.0.0.2 k6tqhl4zn291qoo5.rest
 10.0.0.2 kagdqaxcvkjsm.website
@@ -1211673,30 +1211695,40 @@
 10.0.0.2 lej511y713prbj.rest
 10.0.0.2 likenewvids.online
 10.0.0.2 lordhelpuswithssl.com
+10.0.0.2 lorrygirted.com
+10.0.0.2 lqukunpcegkfy.website
+10.0.0.2 lvsqckalshorv.space
 10.0.0.2 m8kuxqtz1c31pr6w.rest
 10.0.0.2 masklink.org
 10.0.0.2 mdqvsldvuganw.website
+10.0.0.2 mfjdkpezhsft.com
 10.0.0.2 mhpy9etjz1tziwrznzmv.rest
 10.0.0.2 mhyypxfssdbzo.website
 10.0.0.2 mntzrlt.net
 10.0.0.2 mocoanbohoraperoral.cyou
 10.0.0.2 mpcmierkjgpis.online
+10.0.0.2 mrcdoisjdgmjk.site
 10.0.0.2 mrycibqutoz.com
 10.0.0.2 mtbvmwgp3xern3j4.rest
 10.0.0.2 mzwcyoelcvtxv.website
 10.0.0.2 n5eni8hqrzv99cv3zm5xw2cpq.rest
 10.0.0.2 n6g47lwci7orho.rest
 10.0.0.2 navwmaakbo.com
+10.0.0.2 ninetyfitful.com
 10.0.0.2 nke9hg1lkr9ye9jec.rest
 10.0.0.2 nlgpbgc84e5mpv8o8o81goopqoy.rest
 10.0.0.2 noerrorwetlandsalomon.cyou
 10.0.0.2 ntddmyrpxozxj.website
+10.0.0.2 nwdknqxufibrh.site
 10.0.0.2 o5ewhfx38586erle226q212k8241je.rest
 10.0.0.2 o6lgc879rvmzy9yb9u6i8hbm.rest
+10.0.0.2 oarlopdirndls.click
+10.0.0.2 oblatastabdrawly.cyou
 10.0.0.2 observationtable.com
 10.0.0.2 ocjhqsbhoyuht.website
 10.0.0.2 ocxahnpfnthdg.space
 10.0.0.2 ogqvnmguxjwdx.website
+10.0.0.2 oilcvdkizprfv.online
 10.0.0.2 onolylhxavtxr.online
 10.0.0.2 opnobbohq.com
 10.0.0.2 otudwkzdbznuj.website
@@ -1211704,24 +1211736,31 @@
 10.0.0.2 our94lrvcm3npex.rest
 10.0.0.2 overtipterrorsdites.cfd
 10.0.0.2 ovmg7ekv6vktn1rno9e.rest
+10.0.0.2 oxglffodehfoh.online
+10.0.0.2 oxrbqlmvlynmu.website
 10.0.0.2 oyekjskrlapfl.website
 10.0.0.2 pastedict.com
+10.0.0.2 pedeehopestrops.cyou
 10.0.0.2 perilastronaut.com
 10.0.0.2 pfk76w8wt5fttrz9y.rest
 10.0.0.2 pipsol.net
 10.0.0.2 pk8uvtbyilohjvb68.rest
+10.0.0.2 placeantetrousviol.cyou
 10.0.0.2 pltqqfjqsizaj.website
 10.0.0.2 pointbugs.rest
 10.0.0.2 ppauvlzcsdotc.website
 10.0.0.2 prod.untd.com
 10.0.0.2 ptlugbr7z2njhlcx.rest
+10.0.0.2 puntisthoblike.rest
 10.0.0.2 q5ym7umz34k88g8j2jfvim.rest
 10.0.0.2 q79ioczv2lbrzqmf5jn967kq.rest
+10.0.0.2 qcwimyirmvpj.com
 10.0.0.2 qdtvdmtrlrelw.space
 10.0.0.2 qfiobhon.com
 10.0.0.2 qimqebsonbvvy.space
 10.0.0.2 qjfjhuwtczhjk.space
 10.0.0.2 qmtmzhkwieuwi.website
+10.0.0.2 qpywbpoworamu.site
 10.0.0.2 qsxmlczgojkfr.space
 10.0.0.2 quhmyyvtytsxl.website
 10.0.0.2 r95i3bxj2m5jclbqb6o47nhl5c4.rest
@@ -1211745,10 +1211784,14 @@
 10.0.0.2 sdvnalywjleyj.online
 10.0.0.2 secure.securitetotale.fr
 10.0.0.2 sentrydramm.com
+10.0.0.2 servedite.cyou
+10.0.0.2 shirrakiwanis.cfd
 10.0.0.2 sophomorelink.com
+10.0.0.2 srinsbolqpahk.online
 10.0.0.2 stvkr.com
 10.0.0.2 tagocecmqsjch.site
 10.0.0.2 tcq8w7nlwrjwrnji88b8lie7i686m2m.rest
+10.0.0.2 tieboydesired.click
 10.0.0.2 timsef.com
 10.0.0.2 tiozg2jyhbhlz949r86mnek.rest
 10.0.0.2 tjuiriiscwgnl.space
@@ -1211757,31 +1211800,42 @@
 10.0.0.2 trakaff.net
 10.0.0.2 tzngxxrcjym1pxll.rest
 10.0.0.2 u5wv4flj85o5kx3.rest
+10.0.0.2 ubjtmyhxajetb.website
 10.0.0.2 uckyhzypbuouo.space
 10.0.0.2 uncvexomgwrqn.space
 10.0.0.2 undimpintidbugseed.cyou
 10.0.0.2 uoayvkhgccupw.site
+10.0.0.2 uxtcosmsdhpby.site
 10.0.0.2 uyrcbgmxblxqt.website
 10.0.0.2 v57ujb9puiy3mcg7y48etyk9c.rest
 10.0.0.2 v8tzeu2ocv8wpl9kv11x.rest
+10.0.0.2 veilavtdutkpn.online
 10.0.0.2 vfcc8uc3m1mpmt6.rest
 10.0.0.2 vuainhlanqxll.website
 10.0.0.2 vwjqvdiaiezam.website
 10.0.0.2 vxnasnnfbwtbu.website
 10.0.0.2 w88kwcuyxm4t8o87z8x.rest
+10.0.0.2 wamzuzzka.de
 10.0.0.2 warmupposaune.com
 10.0.0.2 wlgzbrextwmfm.website
 10.0.0.2 woekhzwqgrrwj.site
 10.0.0.2 wolf-327b.com
+10.0.0.2 wuvvgqylevsbd.space
+10.0.0.2 wxadfolpmacya.site
 10.0.0.2 xazafvbmicmi.com
 10.0.0.2 xcmsuwqtmkner.site
+10.0.0.2 xjffitcfbxaqg.space
 10.0.0.2 xoodnkycabiof.website
 10.0.0.2 xpjihvoghsfak.website
+10.0.0.2 xsvjtstgjkwui.website
 10.0.0.2 xt4qvilkevo2u5h3m6.rest
 10.0.0.2 xuvopbfhdbioo.site
 10.0.0.2 y1zoxngxp.com
 10.0.0.2 yc2gn9ctbvweqn6qehp.rest
+10.0.0.2 ycmdbhvwupgkt.space
+10.0.0.2 ycnr91cg7cottpwqcug.rest
 10.0.0.2 yjorrx61773427jni5n99z6pt7fyiz68ewyipvk.rest
+10.0.0.2 yqvfvhathvgdb.website
 10.0.0.2 yr4eqxh5y4u3yc.rest
 10.0.0.2 yrqbrggiwhkyw.website
 10.0.0.2 ytdptytbrzrvz.site
@@ -1212560,12 +1212614,14 @@
 10.0.0.2 video-streaming.ezoic.com
 10.0.0.2 3rdspacetech.com
 10.0.0.2 absolutering.com
+10.0.0.2 alchemyjewels.com
 10.0.0.2 alltypo.com
 10.0.0.2 aloofvest.com
 10.0.0.2 ampscamp.net
 10.0.0.2 amuckafternoon.com
 10.0.0.2 barqueue.com
 10.0.0.2 bastingart.com
+10.0.0.2 bigpawdesigns.com
 10.0.0.2 bigworldfashion.com
 10.0.0.2 blackbelted.com
 10.0.0.2 bluevinebooks.com
@@ -1217526,7 +1217582,7 @@
 10.0.0.2 a4.overclockers.ua
 10.0.0.2 novunu.football-plyus.net
 
-# Converted 117872 rules from this source
+# Converted 117933 rules from this source
 
 
-# Total unique domains: 1217482
+# Total unique domains: 1217538
