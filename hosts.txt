@@ -3,7 +3,7 @@
 # Homepage: https://github.com/eugenescodes/adblock2mikrotik
 # License: https://github.com/eugenescodes/adblock2mikrotik/blob/main/LICENSE
 #
-# Last modified: 2026-12-31 05:20:34 UTC
+# Last modified: 2026-12-31 14:01:19 UTC
 #
 # Sources (balanced variants to minimize false positives):
 #
@@ -98831,6 +98831,7 @@
 10.0.0.2 1hwbnu4kzc9rrphmfci.cyou
 10.0.0.2 1i.i1niv63oyb2z2vth.cyou
 10.0.0.2 1i1.badbunnytheelf.online
+10.0.0.2 1i6h3c0gnw.com
 10.0.0.2 1iw9r46xh5.com
 10.0.0.2 1j397opcuw.com
 10.0.0.2 1jlbewhnp5.com
@@ -99417,6 +99418,7 @@
 10.0.0.2 48328f40df.com
 10.0.0.2 487wlz7nbc.com
 10.0.0.2 488fbc6ab6.com
+10.0.0.2 48cedn5k.xyz
 10.0.0.2 48dd51f81a.com
 10.0.0.2 48dswtxkw.com
 10.0.0.2 48gl5yf2jroz5lb65.cyou
@@ -100839,6 +100841,7 @@
 10.0.0.2 aa52jm08ly.com
 10.0.0.2 aa7hzjsow.com
 10.0.0.2 aaaaaco.com
+10.0.0.2 aaalqvddyjrji.site
 10.0.0.2 aab.faperoni.com
 10.0.0.2 aab.z030z.com
 10.0.0.2 aab1.z030z.com
@@ -100856,6 +100859,7 @@
 10.0.0.2 aajgdnvelnwuu.online
 10.0.0.2 aajmonwauihfn.space
 10.0.0.2 aakbsrffmrrae.site
+10.0.0.2 aakxlwyilusen.online
 10.0.0.2 aalbgrdodi.com
 10.0.0.2 aalhykiewihuy.website
 10.0.0.2 aaljgufqhdgwg.space
@@ -101392,6 +101396,7 @@
 10.0.0.2 adfusion.com
 10.0.0.2 adgbb.io.naver.com
 10.0.0.2 adgebra.co
+10.0.0.2 adgibaebjwgit.site
 10.0.0.2 adglobal.tech
 10.0.0.2 adgoto.com
 10.0.0.2 adgridwork.com
@@ -102151,6 +102156,7 @@
 10.0.0.2 afloatawenotion.com
 10.0.0.2 afloatconcentratesanctify.com
 10.0.0.2 afnkxpqtgopan.site
+10.0.0.2 afocallatris.click
 10.0.0.2 aforearound.com
 10.0.0.2 afqsgsazucxwl.site
 10.0.0.2 afqxmyankob.in
@@ -102231,6 +102237,7 @@
 10.0.0.2 aglaresvante.click
 10.0.0.2 aglfelmefbclw.online
 10.0.0.2 agmffsouzfdzs.space
+10.0.0.2 agnexpmkesrob.space
 10.0.0.2 agnxvbmnjekvk.space
 10.0.0.2 agoadgrbzfyjh.com
 10.0.0.2 agoproceedloner.com
@@ -102288,6 +102295,7 @@
 10.0.0.2 ai.bioon.com
 10.0.0.2 aibguprauvfgu.online
 10.0.0.2 aickw1c4w.com
+10.0.0.2 aicqgvcoqrvvg.space
 10.0.0.2 aicryelrhhwya.space
 10.0.0.2 aifamousdashboard.com
 10.0.0.2 aiggtpusimbyo.website
@@ -102307,6 +102315,7 @@
 10.0.0.2 ainxijcegmoux.online
 10.0.0.2 aiocwtzty.com
 10.0.0.2 aiopfjpikqblq.space
+10.0.0.2 aiplmecwkzfzr.space
 10.0.0.2 airbornepensioneradversary.com
 10.0.0.2 aircleaver.com
 10.0.0.2 airconditiontargetexclamation.com
@@ -102394,6 +102403,7 @@
 10.0.0.2 akmebcvieapnx.website
 10.0.0.2 akocpknfyhpme.website
 10.0.0.2 akpjjfwhzcdhn.space
+10.0.0.2 akrachooses.cfd
 10.0.0.2 akrqoqimiltaw.space
 10.0.0.2 aksb-a.akamaihd.net
 10.0.0.2 aksqpawitxar.in
@@ -102558,10 +102568,12 @@
 10.0.0.2 almosto.com
 10.0.0.2 almostpreciousdetach.com
 10.0.0.2 almsjawhdtdel.space
+10.0.0.2 almtzjuxualtl.online
 10.0.0.2 alnhfq9ov4.com
 10.0.0.2 alnkhrhndzofe.online
 10.0.0.2 alnnagsc.in
 10.0.0.2 alnuingarret.cyou
+10.0.0.2 alnvarqzyvdel.site
 10.0.0.2 alnwxhfxgysaik.com
 10.0.0.2 aloftcracking.com
 10.0.0.2 alongseasidecheerful.com
@@ -103921,6 +103933,7 @@
 10.0.0.2 ape.pytch.co.uk
 10.0.0.2 apfsjhnfht.com
 10.0.0.2 apglinks.net
+10.0.0.2 aphasicpistilsfatuate.cfd
 10.0.0.2 aphid.nihilnegativum.com
 10.0.0.2 aphid.polarcop.com
 10.0.0.2 aphid.smartjournal.no
@@ -104071,6 +104084,7 @@
 10.0.0.2 apptquitesouse.com
 10.0.0.2 appview.fafafa.ai
 10.0.0.2 appwebview.com
+10.0.0.2 apricotjam.store
 10.0.0.2 apromoweb.com
 10.0.0.2 apsjjjwnixpku.space
 10.0.0.2 apt-manufacturer.com
@@ -104452,6 +104466,7 @@
 10.0.0.2 avkmgwykmovxx.site
 10.0.0.2 avllyqquuwiit.website
 10.0.0.2 avmakravzqfvj.space
+10.0.0.2 avmrtotpua.de
 10.0.0.2 avnlvdmptywgy.site
 10.0.0.2 avnqsnekvmpzu.site
 10.0.0.2 avouchlawsrethink.com
@@ -104486,6 +104501,7 @@
 10.0.0.2 awbbcre.com
 10.0.0.2 awbpgqgzfehcmf.com
 10.0.0.2 awbqcllwwggff.online
+10.0.0.2 awdcmphlgkiqf.online
 10.0.0.2 awdddntkckatv.online
 10.0.0.2 awdeliverynet.com
 10.0.0.2 awecrptjmp.com
@@ -105424,6 +105440,7 @@
 10.0.0.2 bkpgkbkwiltyo.online
 10.0.0.2 bkrkv.com
 10.0.0.2 bkvgymxeiresc.online
+10.0.0.2 bkvmnqeltiscj.website
 10.0.0.2 bkvoydbakinlq.online
 10.0.0.2 bkwzt6zfx1xg9h1e85pu.cyou
 10.0.0.2 bl5lfn46htwct1ewum5.cyou
@@ -105483,6 +105500,7 @@
 10.0.0.2 blokstvs.xyz
 10.0.0.2 bloktv.xyz
 10.0.0.2 blonte.xyz
+10.0.0.2 bloomrock.info
 10.0.0.2 blopuupfiiicj.website
 10.0.0.2 blossomrainbow.pro
 10.0.0.2 blossomstorm.com
@@ -105503,6 +105521,7 @@
 10.0.0.2 blushingexpert.pro
 10.0.0.2 blutonic.net
 10.0.0.2 blvomohbmlx4egru.cyou
+10.0.0.2 blvosjenlbybg.website
 10.0.0.2 blyiwafrgbnfd.site
 10.0.0.2 blyrcarsysnux.site
 10.0.0.2 blzuqiqqvosqt.online
@@ -105803,12 +105822,14 @@
 10.0.0.2 brtggxecmgxexa.com
 10.0.0.2 brtuigmdbvbjj.site
 10.0.0.2 bruceleadx1.com
+10.0.0.2 brucinsageings.rest
 10.0.0.2 bruisedpollution.com
 10.0.0.2 brusbfjvwpaqx.online
 10.0.0.2 brutus.clicknplay.to
 10.0.0.2 brvoddzitcfwx.site
 10.0.0.2 brwkazikfxctc.site
 10.0.0.2 brxuzgpjnykea.website
+10.0.0.2 bryvsfechnmtq.website
 10.0.0.2 brzz.starwank.com
 10.0.0.2 bs.nakanohito.jp
 10.0.0.2 bs.serving-sys.ru
@@ -105853,6 +105874,7 @@
 10.0.0.2 btjqclzkvudyr.space
 10.0.0.2 btlgp4vze.com
 10.0.0.2 btlohckkeiq.com
+10.0.0.2 btlthmgpfuxch.site
 10.0.0.2 btm9uso7t.com
 10.0.0.2 btmail.di7.org
 10.0.0.2 btmfmxyaqusyv.site
@@ -105924,6 +105946,7 @@
 10.0.0.2 buqnocco62uwbnvxho7r6z8r1f5g41.cyou
 10.0.0.2 buqohmcphqaboi.com
 10.0.0.2 buqpacewtgrle.site
+10.0.0.2 burbarkquiesce.cyou
 10.0.0.2 burboltolid.top
 10.0.0.2 bureauxcope.casa
 10.0.0.2 burette34.com
@@ -105961,6 +105984,7 @@
 10.0.0.2 bvalphaserver.com
 10.0.0.2 bvbypswhds.com
 10.0.0.2 bvcaxuigafgtu.site
+10.0.0.2 bvcdvvotrmrcq.space
 10.0.0.2 bveaafwiwktxb.space
 10.0.0.2 bvhaxafqzblht.site
 10.0.0.2 bvhd1uhl5z.com
@@ -106087,6 +106111,7 @@
 10.0.0.2 bzl4ymobfn8j69kog835xvoq7q81olmhl8j.cyou
 10.0.0.2 bzlhbajvnuatq.site
 10.0.0.2 bzltavhalapzv.online
+10.0.0.2 bzmwapshglwgt.online
 10.0.0.2 bzolrfmatlivs.online
 10.0.0.2 bzopgwxegtuuo.online
 10.0.0.2 bzpnhlysdnfmq.com
@@ -106269,6 +106294,7 @@
 10.0.0.2 calemesmalts.rest
 10.0.0.2 callalelel.info
 10.0.0.2 calledmetheapp.org
+10.0.0.2 callicurfew.cyou
 10.0.0.2 callidrant.rest
 10.0.0.2 calltrack.co
 10.0.0.2 calmcactus.pro
@@ -106317,6 +106343,7 @@
 10.0.0.2 cant3am.com
 10.0.0.2 canulatusker.qpon
 10.0.0.2 canvas-cdn.gdt.qq.com
+10.0.0.2 canvasroll.online
 10.0.0.2 canvassbinder.rest
 10.0.0.2 caoitdzcp.com
 10.0.0.2 caomeixz7.xyz
@@ -106456,6 +106483,7 @@
 10.0.0.2 cboqcvadhrptj.website
 10.0.0.2 cboufsrelp.com
 10.0.0.2 cbqh4uqmzm.com
+10.0.0.2 cbrbbe4dv.com
 10.0.0.2 cbsloirslgakw.space
 10.0.0.2 cbsooaywxukwm.space
 10.0.0.2 cbstctshoywvv.space
@@ -106552,6 +106580,7 @@
 10.0.0.2 cdn.adevbom.com
 10.0.0.2 cdn.admatic.com.tr
 10.0.0.2 cdn.appround.biz
+10.0.0.2 cdn.arborai.xyz
 10.0.0.2 cdn.atenek.com
 10.0.0.2 cdn.c-i.as
 10.0.0.2 cdn.caffeine.ai
@@ -106736,6 +106765,7 @@
 10.0.0.2 cfgqshboimq.com
 10.0.0.2 cfhrvxmt.com
 10.0.0.2 cfngncvzumazd.space
+10.0.0.2 cfpgtqktviegj.site
 10.0.0.2 cfphzvdymxipz.online
 10.0.0.2 cfq892pkj.com
 10.0.0.2 cfssi03yg3.com
@@ -107316,6 +107346,7 @@
 10.0.0.2 coiywmautzjj.com
 10.0.0.2 cojwnjuptdxcgj.com
 10.0.0.2 cojxwgtivzmlq.online
+10.0.0.2 cokjnljhsomgi.site
 10.0.0.2 colanbalkily.com
 10.0.0.2 coldhighlight.com
 10.0.0.2 coldongjiffies.click
@@ -107619,6 +107650,8 @@
 10.0.0.2 cp7iys8fp.com
 10.0.0.2 cpabeyond.com
 10.0.0.2 cpaway.com
+10.0.0.2 cpbuvqgfbqfgf.site
+10.0.0.2 cpdntvdksgqzy.site
 10.0.0.2 cpdoshaafwdzx.space
 10.0.0.2 cpdvdlzrujrsl.online
 10.0.0.2 cpekswqunwtsk.space
@@ -108872,6 +108905,7 @@
 10.0.0.2 defrostborer.cfd
 10.0.0.2 degavxiubxyya.com
 10.0.0.2 deheymjqgdkys.online
+10.0.0.2 dejaepgovffir.website
 10.0.0.2 dejectsloins.rest
 10.0.0.2 dejopwthjnnui.site
 10.0.0.2 dekalauwvzsjz.site
@@ -109006,8 +109040,10 @@
 10.0.0.2 dgpp7fq3iorb.cloudfront.net
 10.0.0.2 dgrpeldt54.com
 10.0.0.2 dgrtccqbovu.com
+10.0.0.2 dguckfkimfnrh.online
 10.0.0.2 dguveltqwkzyg.online
 10.0.0.2 dguvjpegbqawv.online
+10.0.0.2 dgvewdkprmgmy.space
 10.0.0.2 dgw7ae5vrovs7.cloudfront.net
 10.0.0.2 dgwxaedsrledc.site
 10.0.0.2 dgyy59yc.xyz
@@ -109071,6 +109107,7 @@
 10.0.0.2 digitalmerkat.com
 10.0.0.2 digmarvnewxvz.online
 10.0.0.2 diimvugephzxs.space
+10.0.0.2 dijepjvvpbygi.online
 10.0.0.2 dijtvqgoemjhv.website
 10.0.0.2 dikdikszizia.cfd
 10.0.0.2 dikocnfqrfmig.online
@@ -109258,6 +109295,7 @@
 10.0.0.2 dlvrbewxwyrjh.site
 10.0.0.2 dlvsyzqnzkpnq.website
 10.0.0.2 dlwrdwlinolah.space
+10.0.0.2 dlxpgpxozwsax.site
 10.0.0.2 dlysuoekxnktv.site
 10.0.0.2 dlzlyoxcasiey.online
 10.0.0.2 dm.21hubei.com
@@ -109267,6 +109305,7 @@
 10.0.0.2 dm.pushic.com
 10.0.0.2 dm.sanwen.net
 10.0.0.2 dm.slim01.jp
+10.0.0.2 dm.slim02.jp
 10.0.0.2 dm.zjut.cc
 10.0.0.2 dm03ef9xf1.com
 10.0.0.2 dm7gsepi27zsx.cloudfront.net
@@ -109520,6 +109559,7 @@
 10.0.0.2 drtjzmceapgik.space
 10.0.0.2 drtvapwd.com
 10.0.0.2 drtzlecroplvm.online
+10.0.0.2 druggepoller.com
 10.0.0.2 drumcash.com
 10.0.0.2 drurlpyshgher.website
 10.0.0.2 drwkodaraalca.online
@@ -109534,6 +109574,7 @@
 10.0.0.2 ds8k3y2d5n.com
 10.0.0.2 dsa-analytics.de
 10.0.0.2 dsaaxf.com
+10.0.0.2 dsabwzqccwjwd.online
 10.0.0.2 dsafom.click
 10.0.0.2 dsahuo.com
 10.0.0.2 dsajrx.com
@@ -109822,6 +109863,7 @@
 10.0.0.2 dwh-prod.moz.de
 10.0.0.2 dwh3rjyzxj.com
 10.0.0.2 dwjzffrltrzxo.space
+10.0.0.2 dwkkxzdngwcjn.online
 10.0.0.2 dwlv.xyz
 10.0.0.2 dwmmkwxgjrnlm.site
 10.0.0.2 dwmmvolwvpazzn.com
@@ -110046,6 +110088,7 @@
 10.0.0.2 e5726f832b.com
 10.0.0.2 e59x4phq3a.com
 10.0.0.2 e5er9tfyh.com
+10.0.0.2 e5i2u4yy6i178m.rest
 10.0.0.2 e5l7fq2pbhye1u7mbv5j32kc5b.cyou
 10.0.0.2 e664.theoaklandpress.com
 10.0.0.2 e68k5d1yw6.com
@@ -110092,6 +110135,7 @@
 10.0.0.2 eadexchange.com
 10.0.0.2 eadygos.com
 10.0.0.2 eaeaetoimoqkd.site
+10.0.0.2 eaenjfrnzptey.website
 10.0.0.2 eaetyfdjguduu.site
 10.0.0.2 eafcjkqkixxmp.online
 10.0.0.2 eafheomvxy.com
@@ -110324,6 +110368,7 @@
 10.0.0.2 efmh.cn
 10.0.0.2 efmirkvvfyihr.site
 10.0.0.2 efmurkagwzgyy.space
+10.0.0.2 efnekesejpgin.site
 10.0.0.2 efnlidqjvyrjv.site
 10.0.0.2 efoepfgcitoqe.online
 10.0.0.2 efonhlozhvqht.website
@@ -110465,6 +110510,7 @@
 10.0.0.2 el2m3qr7v.com
 10.0.0.2 el6fvu2mo7p2mp2.cyou
 10.0.0.2 el6hzguwug35zv8iy27u6b6tgjky9.cyou
+10.0.0.2 elaifwjyulkoj.space
 10.0.0.2 elastic-campaign.pro
 10.0.0.2 elasticlay.pro
 10.0.0.2 elatedemploy.com
@@ -110562,6 +110608,7 @@
 10.0.0.2 emeutetubbers.cfd
 10.0.0.2 emfnobtpjghax.site
 10.0.0.2 emgzqqfkqypbg.website
+10.0.0.2 emhjnzwdkmxpf.website
 10.0.0.2 emhmrefbsfpnb.space
 10.0.0.2 emisowbx.com
 10.0.0.2 emitlavas.click
@@ -110669,6 +110716,7 @@
 10.0.0.2 eoqemxfhvbqpe.space
 10.0.0.2 eoredi.com
 10.0.0.2 eosaedvbjx.com
+10.0.0.2 eotzxmmbkcsde.site
 10.0.0.2 eowmjxlvrsqgx.website
 10.0.0.2 ep.umobile.pl
 10.0.0.2 ep8g2.ng4g9vptjv752oku5jowyiiqyfw6q.cyou
@@ -110706,6 +110754,7 @@
 10.0.0.2 eq9qnbh53.com
 10.0.0.2 eqcektbzuiowj.site
 10.0.0.2 eqcwxenk7.com
+10.0.0.2 eqeggywpxxqle.online
 10.0.0.2 eqfarzroinvyy.space
 10.0.0.2 eqgjmqagdjx.com
 10.0.0.2 eqhcubtxhoznq.website
@@ -111065,6 +111114,7 @@
 10.0.0.2 exncagcsmnsto.online
 10.0.0.2 exoogtdollarh.website
 10.0.0.2 exoptsvgdyffs.space
+10.0.0.2 exoqqadxdnjb.com
 10.0.0.2 expandsbathingyork.cyou
 10.0.0.2 expdirclk.com
 10.0.0.2 experience.theassemblync.com
@@ -111109,6 +111159,7 @@
 10.0.0.2 eyessparbake.shop
 10.0.0.2 eyewonder.com
 10.0.0.2 eyewondermedia.com
+10.0.0.2 eygabyvobdwty.space
 10.0.0.2 eyhgyzkzjycly.site
 10.0.0.2 eyhnhgqrdqlrf.space
 10.0.0.2 eyjlpaoozqwzj.space
@@ -111136,6 +111187,7 @@
 10.0.0.2 ezggrguxaftmp.online
 10.0.0.2 ezgtycwqghmnk.space
 10.0.0.2 ezifkyjexqllh.space
+10.0.0.2 ezitklhfkmqet.online
 10.0.0.2 ezkccrmvsqzri.site
 10.0.0.2 ezkgsrorgutzi.space
 10.0.0.2 ezptwmty654woz2n57mmuwgju.cyou
@@ -111352,6 +111404,7 @@
 10.0.0.2 fbqhxcrefynme.site
 10.0.0.2 fbqmtmrjoxkfam.com
 10.0.0.2 fbqssastwcyjg.website
+10.0.0.2 fbsihasorkbje.online
 10.0.0.2 fbtisazxvrkwk.site
 10.0.0.2 fbtksfspk.com
 10.0.0.2 fbublltxbvgfw.website
@@ -111468,6 +111521,7 @@
 10.0.0.2 fervvqxoshqfa.space
 10.0.0.2 fessoovy.com
 10.0.0.2 festalegoizer.com
+10.0.0.2 festivebloom.org
 10.0.0.2 festivehorse.com
 10.0.0.2 festtube.com
 10.0.0.2 festyy.com
@@ -111711,6 +111765,7 @@
 10.0.0.2 fimbsilqdqpbs.website
 10.0.0.2 fimony.xyz
 10.0.0.2 fimxtefr.in
+10.0.0.2 fimxwjwrnhhxa.site
 10.0.0.2 financial-agent.headlines.pw
 10.0.0.2 finanvideos.com
 10.0.0.2 findbetterresults.com
@@ -111787,6 +111842,7 @@
 10.0.0.2 fkgpewlsrzwiu.website
 10.0.0.2 fkgqwxttgwdxz.space
 10.0.0.2 fkhbrnayokikj.site
+10.0.0.2 fkhoaxqhublpg.website
 10.0.0.2 fkkuxocsanab.com
 10.0.0.2 fknmxv7zenzxhy4kpgqj.cyou
 10.0.0.2 fknpgxaifiazl.site
@@ -111810,6 +111866,7 @@
 10.0.0.2 flashlightbuilds.com
 10.0.0.2 flauntollapod.cfd
 10.0.0.2 flavidwarwolf.cfd
+10.0.0.2 flavousunring.click
 10.0.0.2 flawlessmaterial.com
 10.0.0.2 flaxstar.mobi
 10.0.0.2 flaxstar.pro
@@ -111994,6 +112051,7 @@
 10.0.0.2 fourthdistributeexpecting.com
 10.0.0.2 fowl.teamyap.app
 10.0.0.2 fox.visionaudiovisual.com
+10.0.0.2 foxesbeedom.rest
 10.0.0.2 foxtbkmussqnq.online
 10.0.0.2 foxuljhpvcbic.online
 10.0.0.2 foxwvfkyfhwjp.com
@@ -112027,6 +112085,7 @@
 10.0.0.2 fpjlioriwdleo.site
 10.0.0.2 fpjsfkktueiwt.online
 10.0.0.2 fpkph.cdnpk.net
+10.0.0.2 fpkwzjibxpo.com
 10.0.0.2 fplxwidbwpfd.com
 10.0.0.2 fpnriyosbcpta.site
 10.0.0.2 fpoejuyzgqoss.site
@@ -112304,6 +112363,7 @@
 10.0.0.2 fwqsaaqqqfsdaw.shop
 10.0.0.2 fwquutbqiiswb.site
 10.0.0.2 fwqxrjwnejorw.online
+10.0.0.2 fwrsymhpsdelw.site
 10.0.0.2 fwrt695iz5z66vqn84g3tt.cyou
 10.0.0.2 fwrtg.com
 10.0.0.2 fwslpa9ks.com
@@ -112934,6 +112994,7 @@
 10.0.0.2 gl-product-analytics.com
 10.0.0.2 gl0r6d2uyy.com
 10.0.0.2 gla3sr9r1m.com
+10.0.0.2 gladeclover.com
 10.0.0.2 gladeriver.pro
 10.0.0.2 glance.inmobi.com
 10.0.0.2 glarierhonorer.rest
@@ -112941,6 +113002,7 @@
 10.0.0.2 glassedflogs.click
 10.0.0.2 glauracerb.cfd
 10.0.0.2 glazyglutoid.click
+10.0.0.2 glcdikscbaujk.website
 10.0.0.2 glcsrv.com
 10.0.0.2 gldmmrynnhwll.space
 10.0.0.2 gldpkxwsmtfzv.online
@@ -113525,6 +113587,7 @@
 10.0.0.2 gvvoeqokbsewm.space
 10.0.0.2 gvwjiasjlk.com
 10.0.0.2 gvwm1ize88hmn5e5g.cyou
+10.0.0.2 gvzbfanzbfwma.online
 10.0.0.2 gw.blacked.com
 10.0.0.2 gw.blackedraw.com
 10.0.0.2 gw.deeper.com
@@ -113579,10 +113642,12 @@
 10.0.0.2 gxsirwagkaeov.com
 10.0.0.2 gxuntweapylyx.website
 10.0.0.2 gxvf.cn
+10.0.0.2 gxvrmdfknnvtl.space
 10.0.0.2 gxxjnurfdtirl.online
 10.0.0.2 gxxoijakeoete.website
 10.0.0.2 gxyvfniyctnrd.site
 10.0.0.2 gxyzkmsksthas.website
+10.0.0.2 gxyzomrfxxggf.space
 10.0.0.2 gxzkljfo.com
 10.0.0.2 gy2ur1wmquh2cinw914xbwvi119714m.cyou
 10.0.0.2 gyarplawuvnxi.site
@@ -113595,6 +113660,7 @@
 10.0.0.2 gyhzfsekgvrud.online
 10.0.0.2 gylhoperszqyh.site
 10.0.0.2 gylor.xyz
+10.0.0.2 gyrjbnlbhgnux.website
 10.0.0.2 gytzzylfaokwt.online
 10.0.0.2 gyujueqeapbsd.site
 10.0.0.2 gyujvfdlqrdrp.site
@@ -113934,6 +114000,7 @@
 10.0.0.2 hentheautumnca.org
 10.0.0.2 hentoe.xyz
 10.0.0.2 henwilkson.com
+10.0.0.2 heptalmammey.cyou
 10.0.0.2 heqghz3kw.com
 10.0.0.2 heqwjmewurngy.space
 10.0.0.2 herbalaffiliateprogram.com
@@ -114169,8 +114236,10 @@
 10.0.0.2 hlopbrndjdqka.website
 10.0.0.2 hlq07cj71c.com
 10.0.0.2 hlqbpuenoslyj.online
+10.0.0.2 hltwyisfvxvhr.com
 10.0.0.2 hlwbjfufqzlwc.site
 10.0.0.2 hlzn71bh261zzgrtx8vklvgp3q.cyou
+10.0.0.2 hlzywqrtajoib.online
 10.0.0.2 hlzz3qt35ko683.rest
 10.0.0.2 hlzzjtdghrvak.online
 10.0.0.2 hmadkixrebk.in
@@ -114191,6 +114260,7 @@
 10.0.0.2 hmphstained.com
 10.0.0.2 hmqivs.com
 10.0.0.2 hmqmdnkyafnp.com
+10.0.0.2 hmqoagqtcilts.website
 10.0.0.2 hmrexwpljiarn.site
 10.0.0.2 hmrgdccbkg.com
 10.0.0.2 hmrkspftaxlsp.space
@@ -114340,6 +114410,7 @@
 10.0.0.2 hpmbyhkmydnna.space
 10.0.0.2 hpmdnetwork.ru
 10.0.0.2 hpojauedaxizv.site
+10.0.0.2 hppawpuxphwff.website
 10.0.0.2 hpplay.cdn.cibn.cc
 10.0.0.2 hpq.thepornstar.com
 10.0.0.2 hprligvddjhcx.space
@@ -114354,6 +114425,7 @@
 10.0.0.2 hpznfzzebpe.com
 10.0.0.2 hpzplstvlj.com
 10.0.0.2 hq1.appsflyer.com
+10.0.0.2 hqcbxhupoubot.space
 10.0.0.2 hqdacihnnldfv.online
 10.0.0.2 hqexgcsgndrbcb.com
 10.0.0.2 hqheegsrbny.com
@@ -114692,6 +114764,7 @@
 10.0.0.2 i5w8iy9x8j1ubk.cyou
 10.0.0.2 i6nnwepgm.com
 10.0.0.2 i7bqmgn87.com
+10.0.0.2 i7ehpuusw.com
 10.0.0.2 i7kawpnwhb.com
 10.0.0.2 i7xkqmhjw.com
 10.0.0.2 i82jic36v.com
@@ -114756,6 +114829,7 @@
 10.0.0.2 ibgrkuyddcrz.com
 10.0.0.2 ibikini.cyou
 10.0.0.2 ibjnbnaeeb.com
+10.0.0.2 ibjyyiribasik.site
 10.0.0.2 ibns3ibgf.com
 10.0.0.2 ibqoiuyqonaxb.space
 10.0.0.2 ibrhkpnhwzvbv.online
@@ -114856,9 +114930,11 @@
 10.0.0.2 idregie.com
 10.0.0.2 idzdsbanio.com
 10.0.0.2 iebmddjximwfv.online
+10.0.0.2 iechwoiszoubk.website
 10.0.0.2 iecwotodwcttu.site
 10.0.0.2 iedchqswx7.com
 10.0.0.2 iegeonzeyqcqu.website
+10.0.0.2 iehbawfxbbcpp.space
 10.0.0.2 iehmiqwudyc.com
 10.0.0.2 iekbntpibhr5wf.cfd
 10.0.0.2 ielhjetsnnsqg.site
@@ -114921,6 +114997,7 @@
 10.0.0.2 igtprwydrkdzq.site
 10.0.0.2 iguana.delbaoliveira.com
 10.0.0.2 igvmnematsmrj.site
+10.0.0.2 igwksxctnpgde.site
 10.0.0.2 igwnocrej.com
 10.0.0.2 igwugieeyvynn.space
 10.0.0.2 igyggpcamwv.com
@@ -114985,6 +115062,7 @@
 10.0.0.2 ijzufelimlfzuqmky.cyou
 10.0.0.2 ik21tzubppt1q15gcnhyw.cfd
 10.0.0.2 ik8f68pffhmbhxc89wg8z.cfd
+10.0.0.2 ikbfjalzmyrja.space
 10.0.0.2 ikbzscamkdyiu.site
 10.0.0.2 ikdcsxcojvcif.space
 10.0.0.2 ikecwekdmbftc.space
@@ -115031,11 +115109,13 @@
 10.0.0.2 illhdguwdgp.com
 10.0.0.2 illuminous.xyz
 10.0.0.2 ilmrcfodqiojq.site
+10.0.0.2 ilnojqmihvhas.online
 10.0.0.2 ilnsuyxbzrcqs.space
 10.0.0.2 ilonte.xyz
 10.0.0.2 ilovego.org
 10.0.0.2 ilpjvskuguizc.space
 10.0.0.2 ilpnnxbdeajcp.space
+10.0.0.2 ilqnlgcfahltn.space
 10.0.0.2 iltmowkvtqvzw.site
 10.0.0.2 iltoyjifpdloe.website
 10.0.0.2 iluelxiiu.com
@@ -115158,6 +115238,7 @@
 10.0.0.2 inapps.appsflyersdk.com
 10.0.0.2 inarmsembowed.click
 10.0.0.2 inbjsnwmwgfjm.site
+10.0.0.2 inburntretenes.rest
 10.0.0.2 incentaclick.com
 10.0.0.2 incimxpfyvtty.online
 10.0.0.2 incoming.telemetry.mozilla.org
@@ -115401,6 +115482,7 @@
 10.0.0.2 irrzipvfvudcn.space
 10.0.0.2 irsbijjrizwfe.com
 10.0.0.2 irsuzniphzkkm.site
+10.0.0.2 irvwjldmacfnp.site
 10.0.0.2 irxtrbfehlpvu.online
 10.0.0.2 iry7addri8.com
 10.0.0.2 irydxyrhbilvn.site
@@ -115547,6 +115629,7 @@
 10.0.0.2 ixegbqlflqiqf.site
 10.0.0.2 ixfbyzmamkeol.space
 10.0.0.2 ixfxnwfbdwckc.website
+10.0.0.2 ixgrlwnovkjoy.site
 10.0.0.2 ixhthuqqwqmmi.site
 10.0.0.2 ixjplbufdjnnz.website
 10.0.0.2 ixkkcgzxxcuba.online
@@ -115690,6 +115773,7 @@
 10.0.0.2 jaljahmuqe.com
 10.0.0.2 jalyjuvgyhowd.website
 10.0.0.2 jameltipoazul.study
+10.0.0.2 jamihhtzscrqa.site
 10.0.0.2 jamony.xyz
 10.0.0.2 jampackedquestion.com
 10.0.0.2 jangonetwork.com
@@ -115744,6 +115828,7 @@
 10.0.0.2 jbptzpyfnbakb.space
 10.0.0.2 jbpxftegijjxt.space
 10.0.0.2 jbriyba0f.com
+10.0.0.2 jbrteaegrovfa.space
 10.0.0.2 jbsotkpqajdfm.website
 10.0.0.2 jbsy20riz9.com
 10.0.0.2 jbtul.com
@@ -116045,6 +116130,7 @@
 10.0.0.2 jkwctrvfhrgdp.space
 10.0.0.2 jkx1w6el24tb2fbccq2tz8ltehc4j8.cfd
 10.0.0.2 jkyevatqeajug.site
+10.0.0.2 jkyfuoakhrwmq.online
 10.0.0.2 jl8m7gvnqnfi2m43.cyou
 10.0.0.2 jl8u2u1.9ul6q3zxiyi1et.cyou
 10.0.0.2 jlfiszmkxnyfb.site
@@ -117136,8 +117222,10 @@
 10.0.0.2 kpjxzrynvrkkd.online
 10.0.0.2 kpkqvqjvypgog.site
 10.0.0.2 kpkvykugexfwa.space
+10.0.0.2 kpmlyuzfwjvnu.space
 10.0.0.2 kpnriildwkfxt.online
 10.0.0.2 kppwstsucjkur.online
+10.0.0.2 kpqmxxvsnhinw.space
 10.0.0.2 kprtltycamybr.website
 10.0.0.2 kprvlbto.com
 10.0.0.2 kprzkcxmy.com
@@ -117154,6 +117242,7 @@
 10.0.0.2 kqbdwsglqapzu.com
 10.0.0.2 kqepbiifedpok.space
 10.0.0.2 kqezisqnvieqr.site
+10.0.0.2 kqfcuuqkjcrzi.site
 10.0.0.2 kqg8jh8rk.com
 10.0.0.2 kqgjlaunyqwrk.online
 10.0.0.2 kqhfutuzlkunr.website
@@ -117196,6 +117285,7 @@
 10.0.0.2 krntflqg.com
 10.0.0.2 krpxzaxqykgwi.website
 10.0.0.2 krqeabshyxnbp.space
+10.0.0.2 krrmfqpeaebek.space
 10.0.0.2 kruglyashka.link
 10.0.0.2 krutilka.net
 10.0.0.2 krwxlycedbrrf.online
@@ -117236,6 +117326,7 @@
 10.0.0.2 kthul22k2z.com
 10.0.0.2 kthuynvnfbhtu.space
 10.0.0.2 ktiebyesqavuz.online
+10.0.0.2 ktiojwzmu.in
 10.0.0.2 ktkjmp.com
 10.0.0.2 ktlhehgts.com
 10.0.0.2 ktlztpx8f.com
@@ -117335,6 +117426,7 @@
 10.0.0.2 kw7addjwr.com
 10.0.0.2 kwahucohl.com
 10.0.0.2 kwdddymzcebzh.site
+10.0.0.2 kwfiaakcpxuvs.website
 10.0.0.2 kwgjchwfrauim.online
 10.0.0.2 kwgvshdzl.com
 10.0.0.2 kwgzjzkoyheon.space
@@ -117471,6 +117563,7 @@
 10.0.0.2 ladskiz.com
 10.0.0.2 ladsmnbkcsmts.online
 10.0.0.2 ladybug.ficabo.com
+10.0.0.2 laghukos.de
 10.0.0.2 lagidrjabwcej.online
 10.0.0.2 lagzrikroxbac.online
 10.0.0.2 lahtavpk.in
@@ -117508,6 +117601,7 @@
 10.0.0.2 lanxtkacpucpc.site
 10.0.0.2 laougkiqafigu.online
 10.0.0.2 laovdcnyfhkxr.space
+10.0.0.2 lapax56.online
 10.0.0.2 lapismizzle.cyou
 10.0.0.2 lapithinswept.cfd
 10.0.0.2 lappetsjun.rest
@@ -117599,6 +117693,7 @@
 10.0.0.2 lcfxfagwwpmef.online
 10.0.0.2 lcgwexhcrjeel.website
 10.0.0.2 lchtraf.com
+10.0.0.2 lcivdtxmddipg.website
 10.0.0.2 lckvhfooxkjwq.com
 10.0.0.2 lcnvwinyavuha.site
 10.0.0.2 lcoafpimtnkss.site
@@ -117675,6 +117770,7 @@
 10.0.0.2 lehrer-finden.de
 10.0.0.2 lehshobkqhhty.online
 10.0.0.2 lehvokexdzgro.online
+10.0.0.2 leibulapleqff.site
 10.0.0.2 leigfvziukgvj.website
 10.0.0.2 lekmdwuawyehh.site
 10.0.0.2 leksrqjdddlhl.online
@@ -117702,6 +117798,7 @@
 10.0.0.2 lepetitdiary.com
 10.0.0.2 leproletsu.link
 10.0.0.2 lepxtxsbucqzl.space
+10.0.0.2 leqeitdrii.icu
 10.0.0.2 leroj.elitegol.tv
 10.0.0.2 lesayxnqiehdt.website
 10.0.0.2 lesionsburlies.qpon
@@ -117809,6 +117906,7 @@
 10.0.0.2 liegelygosport.com
 10.0.0.2 lienishonwqtd.com
 10.0.0.2 liernefaut.cfd
+10.0.0.2 lietsvsvxtddi.space
 10.0.0.2 lieyerrxyaxfl.online
 10.0.0.2 lifapdowgxnpu.online
 10.0.0.2 lifeboatlegalalleviate.com
@@ -117983,6 +118081,7 @@
 10.0.0.2 lknkjugdwtipe.space
 10.0.0.2 lkpda6xuy.com
 10.0.0.2 lkpseyc3d.com
+10.0.0.2 lkqwtedbocxeq.website
 10.0.0.2 lkremqcsocetq.online
 10.0.0.2 lksbnrs.com
 10.0.0.2 lkssnqrfogwrln.com
@@ -118428,6 +118527,7 @@
 10.0.0.2 lqwtnkqotktxo.site
 10.0.0.2 lqxyabmxemiew.space
 10.0.0.2 lqyefzjryxsfa.site
+10.0.0.2 lqygkbglosubn.site
 10.0.0.2 lqzayorfcnisr.site
 10.0.0.2 lrahczlcvkioo.online
 10.0.0.2 lrbjxoyvrfnlb.site
@@ -118529,6 +118629,7 @@
 10.0.0.2 luue6en2mkihm6zk.cyou
 10.0.0.2 luupbprahqlvc.site
 10.0.0.2 luvttuhc.in
+10.0.0.2 luwbrryksrldu.website
 10.0.0.2 luwoz6ptxxjphzhz.cyou
 10.0.0.2 luwvyzb8f8rfhbn9vor2b.cyou
 10.0.0.2 luxkzduukried.website
@@ -118637,6 +118738,7 @@
 10.0.0.2 lzcr41vbp.com
 10.0.0.2 lzdjxp.icu
 10.0.0.2 lzdmbrdgkzqyq.space
+10.0.0.2 lzdonsrzebbbu.online
 10.0.0.2 lzduxwzbqqlyx.space
 10.0.0.2 lzdxkstfottwm.space
 10.0.0.2 lzegjbhetdfak.site
@@ -118808,6 +118910,7 @@
 10.0.0.2 mamamia.vintageporno.stream
 10.0.0.2 mamka.aviasales.ru
 10.0.0.2 mammazentrum-hamburg.de
+10.0.0.2 mammeyinbody.cyou
 10.0.0.2 manage.wdfans.cn
 10.0.0.2 manalyticshub.com
 10.0.0.2 manartrol.online
@@ -121187,6 +121290,7 @@
 10.0.0.2 mdcwmkhnqvmdk.space
 10.0.0.2 mddncrseyoibm.site
 10.0.0.2 mdfo3nlo.xyz
+10.0.0.2 mdhsaigbbtxbi.website
 10.0.0.2 mdjjnuoynxfwr.site
 10.0.0.2 mdlidofju.com
 10.0.0.2 mdlvjwcrxxmbh.online
@@ -121285,6 +121389,11 @@
 10.0.0.2 melaminembrake.cfd
 10.0.0.2 melamintimaeus.cfd
 10.0.0.2 melaniclooch.cyou
+10.0.0.2 melidata.mercadolibre.com
+10.0.0.2 melidata.mercadopago.com
+10.0.0.2 melidata.mercadopago.com.mx
+10.0.0.2 melidata.mercadoshops.com.mx
+10.0.0.2 melidata.metroscubicos.com.mx
 10.0.0.2 meljrogctjnhs.site
 10.0.0.2 mellodur.net
 10.0.0.2 melodic-mess.com
@@ -121423,6 +121532,7 @@
 10.0.0.2 mfyppiohvcpo.de
 10.0.0.2 mg.32r.com
 10.0.0.2 mg0pfou5o.com
+10.0.0.2 mg2pevzr4.com
 10.0.0.2 mg2z5bcv3q2pik.cyou
 10.0.0.2 mgaljegszno.com
 10.0.0.2 mgatwcupcsojs.space
@@ -121451,6 +121561,7 @@
 10.0.0.2 mh-bv.eu
 10.0.0.2 mh3ubx2riqvmu6.cyou
 10.0.0.2 mhaafduliizbe.site
+10.0.0.2 mhabnbajvgaic.site
 10.0.0.2 mhaqoffcj7.com
 10.0.0.2 mharavczumra.in
 10.0.0.2 mhdedwuoizacg.space
@@ -121467,6 +121578,7 @@
 10.0.0.2 mhmciof8ef.com
 10.0.0.2 mhnzcdghwawjvq.com
 10.0.0.2 mhoivviacfglj.site
+10.0.0.2 mhpbqptsrzhhj.site
 10.0.0.2 mhpcnbxacpnla.space
 10.0.0.2 mhqvqhi3w1kopjhn4kr.cyou
 10.0.0.2 mhsjbnysyqphv.online
@@ -121572,6 +121684,7 @@
 10.0.0.2 mj5b3nqi3qz5nq.cyou
 10.0.0.2 mjcnps2nd.com
 10.0.0.2 mjdvqfoffagkp.online
+10.0.0.2 mjenbrdmiqecr.site
 10.0.0.2 mjf6aq4jua.com
 10.0.0.2 mjhwpnzxkjocw.space
 10.0.0.2 mjlrssyhioj.com
@@ -121611,11 +121724,13 @@
 10.0.0.2 mkpk53re94zfkeql2cy42mb.cfd
 10.0.0.2 mkqatqmmgkrja.site
 10.0.0.2 mkqecvitrohbh.online
+10.0.0.2 mkqlmypvdqfwb.site
 10.0.0.2 mkrf7h4454loik.cfd
 10.0.0.2 mkrrsmpmbctag.site
 10.0.0.2 mkrwxkyyfbeic.site
 10.0.0.2 mks8vq5qfu.com
 10.0.0.2 mkszmtwseijwh.site
+10.0.0.2 mkvhlfsglrdkg.space
 10.0.0.2 mkwvbwevslxfc.website
 10.0.0.2 mkyc81u6je.com
 10.0.0.2 mkyjqgvfqzjzh.space
@@ -121979,6 +122094,7 @@
 10.0.0.2 msqivylzpgpzn.online
 10.0.0.2 msrg1wh3k.com
 10.0.0.2 msrnwqmoqkzkn.online
+10.0.0.2 mssevents.mercadolibre.com.mx
 10.0.0.2 mstat.acestream.net
 10.0.0.2 mstats.uz.zgora.pl
 10.0.0.2 mstoqchbixqa.com
@@ -122143,6 +122259,7 @@
 10.0.0.2 mwzovcuzsqpyv.site
 10.0.0.2 mx278ol2d.com
 10.0.0.2 mx6.3pornhere.com
+10.0.0.2 mxakojaephati.online
 10.0.0.2 mxana.tacool.com
 10.0.0.2 mxanalytics.youruncensoredai.workers.dev
 10.0.0.2 mxauvrtdm.com
@@ -122238,6 +122355,7 @@
 10.0.0.2 mzbdzmuldbkfw.website
 10.0.0.2 mzcjystepddek.site
 10.0.0.2 mzehuksmeanp.in
+10.0.0.2 mzeyoxrqofoop.site
 10.0.0.2 mzgeyizpftsvb.space
 10.0.0.2 mzhhespozuwia.online
 10.0.0.2 mzhvlsjtzjff.com
@@ -122472,6 +122590,7 @@
 10.0.0.2 neatcosmos.com
 10.0.0.2 neatpiano.com
 10.0.0.2 neatwheel.com
+10.0.0.2 nebeojzmnpizp.site
 10.0.0.2 nebnfvbsgosfp.site
 10.0.0.2 nebpfhqbnkvab.site
 10.0.0.2 necessarilymosquitoheadphones.com
@@ -122579,6 +122698,7 @@
 10.0.0.2 nfvhaykwspcus.website
 10.0.0.2 nfvlaoizfiucd.site
 10.0.0.2 nfvpgpsgyeprb.online
+10.0.0.2 nfvpqazasivne.website
 10.0.0.2 nfvsfizywhkvp.site
 10.0.0.2 nfwebminer.com
 10.0.0.2 nfzlqrbklkecs.space
@@ -122624,6 +122744,7 @@
 10.0.0.2 nhbwhhjdbkgzm.space
 10.0.0.2 nhczsqgzpvejk.com
 10.0.0.2 nhfkuabmtisjt.online
+10.0.0.2 nhfricrgqkpju.space
 10.0.0.2 nhgeedbrhdgxe.website
 10.0.0.2 nhgmymxth.com
 10.0.0.2 nhgnwknoi4r1tmburi5bk.cyou
@@ -122848,6 +122969,7 @@
 10.0.0.2 noddimomble.rest
 10.0.0.2 node.zenivora.info
 10.0.0.2 nodvfmxwshviq.website
+10.0.0.2 noftyyuduqjsh.site
 10.0.0.2 nohdfuhouqyyd.space
 10.0.0.2 noitwftdyonao.website
 10.0.0.2 nojnhtpmmdthl.online
@@ -122976,6 +123098,7 @@
 10.0.0.2 nrfvq6g98.com
 10.0.0.2 nrged.com
 10.0.0.2 nrgfaqsnxwavs.site
+10.0.0.2 nrhhnebuoygjw.online
 10.0.0.2 nrhygdnepjsok.space
 10.0.0.2 nrjfaxyohfuvl.online
 10.0.0.2 nrnanbwkwd.com
@@ -123017,6 +123140,7 @@
 10.0.0.2 nsomedidm.xyz
 10.0.0.2 nsouciwheres.org
 10.0.0.2 nspmotion.com
+10.0.0.2 nsqyfydtnqfny.online
 10.0.0.2 nsrsvzdzatpap.site
 10.0.0.2 nstat.headlines.pw
 10.0.0.2 nsthczdba1.com
@@ -123038,6 +123162,7 @@
 10.0.0.2 ntjeajishnxii.site
 10.0.0.2 ntjzyxcbsp.com
 10.0.0.2 ntk.faptor.com
+10.0.0.2 ntlpwbwgetsie.space
 10.0.0.2 ntmoeaklumlnv.website
 10.0.0.2 ntmunhlaxbsrp.online
 10.0.0.2 ntntmjorwgqed.site
@@ -123064,6 +123189,7 @@
 10.0.0.2 nucleo.online
 10.0.0.2 nucluewktgfak.website
 10.0.0.2 nucppjcuskmeg.com
+10.0.0.2 nudgespostwarfundus.cfd
 10.0.0.2 nuduminapt.rest
 10.0.0.2 nug2lfj23b7vtv.rest
 10.0.0.2 nuggetscrore.life
@@ -123078,6 +123204,7 @@
 10.0.0.2 numberium.com
 10.0.0.2 numinefidding.cfd
 10.0.0.2 numufyxifp.com
+10.0.0.2 nuowopywfmbup.online
 10.0.0.2 nuqwe.com
 10.0.0.2 nuraghecornage.cyou
 10.0.0.2 nurgyloyssaim.online
@@ -123503,6 +123630,7 @@
 10.0.0.2 ofmxtlbgqp.com
 10.0.0.2 ofnpsvob.com
 10.0.0.2 ofnwtvzgfkcja.site
+10.0.0.2 ofolefgplvqlj.com
 10.0.0.2 ofpagrfix.in
 10.0.0.2 ofppahlkiz.com
 10.0.0.2 ofrkavgixkur.in
@@ -123523,6 +123651,7 @@
 10.0.0.2 ogfbb.net
 10.0.0.2 ogfkpyvpe.in
 10.0.0.2 ogfli633terj4c7en9viiulgiexx1ttghm3.cyou
+10.0.0.2 oggwpsojiufso.space
 10.0.0.2 oghxipocwoqx.in
 10.0.0.2 ogioglfzpbfnr.online
 10.0.0.2 ogizpanii.com
@@ -123543,6 +123672,7 @@
 10.0.0.2 ogwczjcuwpihk.space
 10.0.0.2 ogwz49r3jo83chpq7vv8.6ppw4gw8f6lmrx.cyou
 10.0.0.2 ogyegeugvwybx.online
+10.0.0.2 ogzncnfucjaml.com
 10.0.0.2 ogzqfnrjkvvdd.space
 10.0.0.2 oh4jvaxpas.com
 10.0.0.2 ohbah.com
@@ -123566,6 +123696,7 @@
 10.0.0.2 ohlladamnak.in
 10.0.0.2 ohlmmuxcu.in
 10.0.0.2 ohmy.bid
+10.0.0.2 ohnxuxvnsipam.website
 10.0.0.2 ohpfnxpyyrydv.space
 10.0.0.2 ohphlauwewusx.site
 10.0.0.2 ohpqrilrghtbp.site
@@ -123595,6 +123726,7 @@
 10.0.0.2 oimg.nbcuni.com
 10.0.0.2 oimywcipilemcn.com
 10.0.0.2 oiohevpjkf.com
+10.0.0.2 oiolaajialozv.space
 10.0.0.2 oipiiyeigycmo.online
 10.0.0.2 oiqnbjouhsgjk.website
 10.0.0.2 oiquencdy.click
@@ -123689,6 +123821,7 @@
 10.0.0.2 olcum.u2aistudio.com
 10.0.0.2 old-make.pro
 10.0.0.2 oldroiwqvmmpu.website
+10.0.0.2 olebhcpbznogo.online
 10.0.0.2 oleinstrays.rest
 10.0.0.2 olenahunchy.cfd
 10.0.0.2 oleopapayas.cfd
@@ -123958,6 +124091,7 @@
 10.0.0.2 orfrsexlxozvc.site
 10.0.0.2 organic-doberman.pikapod.net
 10.0.0.2 organicextentbounds.com
+10.0.0.2 orhctiaqxhin.in
 10.0.0.2 orhsdusozhmii.website
 10.0.0.2 orientaldumbest.com
 10.0.0.2 origin1266.fun
@@ -124015,6 +124149,7 @@
 10.0.0.2 ossoqzkvyjrst.site
 10.0.0.2 ostealtinta.cyou
 10.0.0.2 ostentxylyl.rest
+10.0.0.2 osticcobia.com
 10.0.0.2 ostlon.com
 10.0.0.2 ostrich.getschools.org
 10.0.0.2 ostrich.hegic-tokenizer.co
@@ -124061,6 +124196,7 @@
 10.0.0.2 ottodpmmuvca.in
 10.0.0.2 ottzquufeqnef.com
 10.0.0.2 otvojqdrozce.com
+10.0.0.2 otvruknki.de
 10.0.0.2 otwwuluktaena.site
 10.0.0.2 otyjvmssiphai.online
 10.0.0.2 otzqkansmjoik.site
@@ -124214,6 +124350,7 @@
 10.0.0.2 oyb2ev9lqn.com
 10.0.0.2 oybodqklhesoc.online
 10.0.0.2 oyeuljbxouvlm.site
+10.0.0.2 oygnbkpsfw.com
 10.0.0.2 oyhphlsfbckdy.online
 10.0.0.2 oyi9f1kbaj.com
 10.0.0.2 oyjtdthtoynft.space
@@ -124241,6 +124378,7 @@
 10.0.0.2 ozfisiodlybdi.site
 10.0.0.2 ozjsxokbzexyr.site
 10.0.0.2 ozkpzubzu.in
+10.0.0.2 ozlapuchborld.website
 10.0.0.2 ozljitrwzoleg.online
 10.0.0.2 oznsetopzuhuj.online
 10.0.0.2 oznyzuzjdymjy.site
@@ -124340,6 +124478,7 @@
 10.0.0.2 p644.thereporter.com
 10.0.0.2 p66jed4iv.com
 10.0.0.2 p6c8ggg8lu8r8o7ynijbp.cfd
+10.0.0.2 p6cjje4bpy.com
 10.0.0.2 p6jz26hyq9m6wr466w4961.cfd
 10.0.0.2 p6kw8oizo.com
 10.0.0.2 p6n0g0ia.xyz
@@ -124384,6 +124523,7 @@
 10.0.0.2 pagazqoxgn.de
 10.0.0.2 pagead.l.google.com
 10.0.0.2 pagead2.googleadservices.com
+10.0.0.2 pagedecipient.org
 10.0.0.2 pagefair.com
 10.0.0.2 pagerank-ranking.de
 10.0.0.2 pagerank4you.com
@@ -124417,6 +124557,7 @@
 10.0.0.2 panel.adsaro.com
 10.0.0.2 panel.adtryx.com
 10.0.0.2 panel.bcnmonetize.com
+10.0.0.2 pangylmldrtia.website
 10.0.0.2 panther.codyhatfield.me
 10.0.0.2 panther.familytools.app
 10.0.0.2 panther.thestocks.im
@@ -124570,6 +124711,7 @@
 10.0.0.2 pdata.imersian.com
 10.0.0.2 pdbarea.com
 10.0.0.2 pdbemjjzwqcws.online
+10.0.0.2 pdbmcuwbczcvu.site
 10.0.0.2 pdbmlcujykqfo.website
 10.0.0.2 pdbqrejamdktv.website
 10.0.0.2 pdcqkazovygxp.online
@@ -124634,6 +124776,7 @@
 10.0.0.2 pefimatupajany.com
 10.0.0.2 pefmpirruasuw.site
 10.0.0.2 pehlnisosyxpa.online
+10.0.0.2 pejxemoyuvaje.website
 10.0.0.2 pekbrlnskbeee.website
 10.0.0.2 pekrqyieeeeht.online
 10.0.0.2 pektjimkqyyel.online
@@ -124648,6 +124791,7 @@
 10.0.0.2 pennonsneology.cyou
 10.0.0.2 pennyotcstock.com
 10.0.0.2 pennyweb.com
+10.0.0.2 penwxmqmsfucp.website
 10.0.0.2 penxiangge.com
 10.0.0.2 peoxqemwefibz.space
 10.0.0.2 pepburst.com
@@ -124676,6 +124820,7 @@
 10.0.0.2 pervertmine.com
 10.0.0.2 pesezupdbt.com
 10.0.0.2 peskyinvestment.com
+10.0.0.2 pestlesescapes.com
 10.0.0.2 pesvmefxwotlg.space
 10.0.0.2 petendereruk.com
 10.0.0.2 peterstousle.rest
@@ -124705,6 +124850,7 @@
 10.0.0.2 pfk94y5ke.com
 10.0.0.2 pfkorxvpmpazz.online
 10.0.0.2 pflexads.com
+10.0.0.2 pflhxjjztbxin.space
 10.0.0.2 pfmlzsxbuvrnp.space
 10.0.0.2 pfnqesxz.com
 10.0.0.2 pfoobfvapw.in
@@ -124732,6 +124878,7 @@
 10.0.0.2 pgjazhdxsg.com
 10.0.0.2 pgjkzudcnwyzk.online
 10.0.0.2 pgkaouggnuvqj.site
+10.0.0.2 pgkozpsbzjrbz.website
 10.0.0.2 pgmediaserve.com
 10.0.0.2 pgpacqrwlvosp.online
 10.0.0.2 pgpartner.com
@@ -124744,6 +124891,7 @@
 10.0.0.2 pguovsybzatfr.space
 10.0.0.2 pgvdgohkhxept.site
 10.0.0.2 pgvdhmjeqgkxy.site
+10.0.0.2 pgwkjdrpbyhai.online
 10.0.0.2 pgyikoxaonfpt.site
 10.0.0.2 pgzmbkdavgilh.online
 10.0.0.2 ph-ca.geomirror.net
@@ -124772,6 +124920,7 @@
 10.0.0.2 phaseshift.almagrow.com
 10.0.0.2 phasqwoicmiwv.site
 10.0.0.2 phbkicidapnar.online
+10.0.0.2 phcypgpceywsm.online
 10.0.0.2 phczfkaoemyuv.site
 10.0.0.2 phe.amraha-3iw.com
 10.0.0.2 pheasant.ampapageorgiou.gr
@@ -124852,6 +125001,7 @@
 10.0.0.2 pigstykea.cyou
 10.0.0.2 pigtre.com
 10.0.0.2 pihatggmav.in
+10.0.0.2 pihiyzipfhxeh.website
 10.0.0.2 piiarrbigagxo.site
 10.0.0.2 piiesnlyvmt.com
 10.0.0.2 piifivbhonlnu.site
@@ -125292,6 +125442,7 @@
 10.0.0.2 pon-prairie.com
 10.0.0.2 ponafet.ru
 10.0.0.2 poneytinosa.rest
+10.0.0.2 ponmcs.click
 10.0.0.2 ponos.zeronaught.com
 10.0.0.2 ponqykyn2f8zn1t78jhte8f.cyou
 10.0.0.2 ponteeensigns.cfd
@@ -125304,6 +125455,7 @@
 10.0.0.2 popailhncb.icu
 10.0.0.2 popcent.net
 10.0.0.2 popcent.org
+10.0.0.2 popcgbeizonln.site
 10.0.0.2 popcorncelemin.shop
 10.0.0.2 popcorntime.com.br
 10.0.0.2 popcpm.com
@@ -125603,11 +125755,13 @@
 10.0.0.2 psdovpvghfphju.com
 10.0.0.2 psdsksqnfqiuwz.com
 10.0.0.2 psifiufkcnuhd.site
+10.0.0.2 psigkobi.cfd
 10.0.0.2 psiknzxzdbhiw.space
 10.0.0.2 psilemjexhttc.site
 10.0.0.2 psirhenkehqfy.website
 10.0.0.2 psjadixqzliqg.online
 10.0.0.2 pskatfevttlam.online
+10.0.0.2 psmmmzfnouqfs.online
 10.0.0.2 psnxiljx.com
 10.0.0.2 psonstrentie.info
 10.0.0.2 pspzqbzejhcme.site
@@ -125660,6 +125814,7 @@
 10.0.0.2 ptuvrnvucpoag.online
 10.0.0.2 ptvhmrafbesvz.online
 10.0.0.2 ptxavpuavrqfi.online
+10.0.0.2 ptxhxydbzixcy.space
 10.0.0.2 ptzjcrdikuyty.online
 10.0.0.2 ptzpaxq7bu.com
 10.0.0.2 ptzxed507.com
@@ -125816,6 +125971,7 @@
 10.0.0.2 pwaefamkqslht.site
 10.0.0.2 pwbceoaiwxnqa.space
 10.0.0.2 pwbgfclmc5hwuuh.cfd
+10.0.0.2 pwbmfdcouuhql.online
 10.0.0.2 pwdh28pof.com
 10.0.0.2 pwekmjjdypdru.online
 10.0.0.2 pwfyctstfkhcz.space
@@ -125863,6 +126019,7 @@
 10.0.0.2 pxnnijbiqgkgy.site
 10.0.0.2 pxoceymjcvkzc.com
 10.0.0.2 pxointr.com
+10.0.0.2 pxoisqbzluxtn.site
 10.0.0.2 pxokckpyttxdc.website
 10.0.0.2 pxokvikszztpf.online
 10.0.0.2 pxpfnbe1t1.com
@@ -126154,7 +126311,9 @@
 10.0.0.2 qicponpbnzrfr.site
 10.0.0.2 qicwhgi8wc6lwv3.cyou
 10.0.0.2 qidrawowm.in
+10.0.0.2 qidrvnzyqrdjr.space
 10.0.0.2 qiey8zrxz.com
+10.0.0.2 qificifvbprhy.site
 10.0.0.2 qigdkygap.de
 10.0.0.2 qiikrofqerfbu.site
 10.0.0.2 qilathqmosllt.site
@@ -126247,6 +126406,7 @@
 10.0.0.2 qmepjwlgp.com
 10.0.0.2 qmfbaownxlecs.space
 10.0.0.2 qmfqwayni.com
+10.0.0.2 qmgxhivnfpwry.online
 10.0.0.2 qmj89db55u.com
 10.0.0.2 qmjgalvrybilh.online
 10.0.0.2 qmkdxbbsiaait.space
@@ -126513,6 +126673,7 @@
 10.0.0.2 qvrwjxanhbqwd.site
 10.0.0.2 qvscbfsycupgc.website
 10.0.0.2 qvsvnckpsmbdu.online
+10.0.0.2 qvswqovcmzocd.online
 10.0.0.2 qvtsdmtmmp.com
 10.0.0.2 qvunfguuday.com
 10.0.0.2 qvvjsjcryydwu.space
@@ -126569,6 +126730,7 @@
 10.0.0.2 qyaozxmpwocqb.online
 10.0.0.2 qyatbxovmbznu.website
 10.0.0.2 qycrmomjfzjhv.site
+10.0.0.2 qycstfgolflhu.online
 10.0.0.2 qyexjolwpv6wvgbet5wp.cfd
 10.0.0.2 qyfkhibpaggzg.space
 10.0.0.2 qyhyypnoyzqkr.online
@@ -126608,6 +126770,7 @@
 10.0.0.2 qztlybprmppqv.online
 10.0.0.2 qzyyvctvjqiqz.com
 10.0.0.2 qzzfaxvnzi.com
+10.0.0.2 qzzkhvzzfcses.space
 10.0.0.2 qzzxqwytkjzk.com
 10.0.0.2 qzzynz76mqrz5w.cfd
 10.0.0.2 r-tag.coeteco.jp
@@ -126863,6 +127026,7 @@
 10.0.0.2 rdblieez7.com
 10.0.0.2 rdchdwkqmdhxr.website
 10.0.0.2 rdduxznjoytvg.online
+10.0.0.2 rdektbvyegitl.site
 10.0.0.2 rdemlukxlxtrj.online
 10.0.0.2 rdgck4jo4.com
 10.0.0.2 rdgfsiquyoptx.site
@@ -126952,6 +127116,7 @@
 10.0.0.2 redxeeyzumanp.online
 10.0.0.2 reeareuvukmvo.online
 10.0.0.2 reebr.com
+10.0.0.2 reedingdermasgingely.cfd
 10.0.0.2 reedsbullyingpastel.com
 10.0.0.2 reelectknelled.click
 10.0.0.2 refbanners.website
@@ -127911,6 +128076,7 @@
 10.0.0.2 rw56y62bgg.com
 10.0.0.2 rwaddzdgiwsbu.site
 10.0.0.2 rwazlnzixclmx.space
+10.0.0.2 rwblbrhwucxun.site
 10.0.0.2 rwemepyfibwvu.space
 10.0.0.2 rwfrunaxxw.com
 10.0.0.2 rwgvmsieccxdw.site
@@ -128503,6 +128669,7 @@
 10.0.0.2 selectr.net
 10.0.0.2 selenageiger.cfd
 10.0.0.2 selinaabater.cyou
+10.0.0.2 sembryxjzbztf.space
 10.0.0.2 semi-cod.nnmclub.ch
 10.0.0.2 seminaraileenreschedule.com
 10.0.0.2 seminarhost.com
@@ -129292,6 +129459,7 @@
 10.0.0.2 spherelilac.com
 10.0.0.2 spiceacorn.com
 10.0.0.2 spichufzarhiu.website
+10.0.0.2 spiculabatiste.com
 10.0.0.2 spider.capricciocolumbus.org
 10.0.0.2 spider.hoomie.online
 10.0.0.2 spider.storiesofchang.com
@@ -129511,6 +129679,7 @@
 10.0.0.2 sst.yousty.ch
 10.0.0.2 ssts.adsxpress.de
 10.0.0.2 ssuauycmvnejp.site
+10.0.0.2 ssviclifvtxci.site
 10.0.0.2 ssyegkbu0g.com
 10.0.0.2 ssyjsfnjmkzot.space
 10.0.0.2 st-fly.b-cdn.net
@@ -131138,6 +131307,7 @@
 10.0.0.2 summutsnivels.cfd
 10.0.0.2 sumo.com
 10.0.0.2 sundhopen.site
+10.0.0.2 sundjnpvoszib.online
 10.0.0.2 sunlightmetrics.b-cdn.net
 10.0.0.2 sunny-measurement.pro
 10.0.0.2 sunnylinen.biz
@@ -131276,12 +131446,14 @@
 10.0.0.2 sxcclxzqbmxvi.space
 10.0.0.2 sxchbpyobqvxj.site
 10.0.0.2 sxdxdxezkc.com
+10.0.0.2 sxfdwktliqxaj.site
 10.0.0.2 sxfovviemdmcf.space
 10.0.0.2 sxgbnjmbqacpw.space
 10.0.0.2 sxgrlpsptwjrs.online
 10.0.0.2 sxhtmylooxhxj.site
 10.0.0.2 sxhvutuncarlb.space
 10.0.0.2 sxjucumuasmes.space
+10.0.0.2 sxleqpcuojebg.space
 10.0.0.2 sxlkcghanlfap.site
 10.0.0.2 sxocvzgnnyo.com
 10.0.0.2 sxomlwvaetoek.site
@@ -131808,6 +131980,7 @@
 10.0.0.2 tbtgmqkpjvhzu.website
 10.0.0.2 tbthrfrgkqltpw.com
 10.0.0.2 tbtnygaroohkv.website
+10.0.0.2 tbvblwifcpaab.website
 10.0.0.2 tbvjqbdybmyiae.com
 10.0.0.2 tbw31tlklby2kin11r2p8x4b.cyou
 10.0.0.2 tbykstxvosvcg.space
@@ -131982,6 +132155,7 @@
 10.0.0.2 tgigyxgmpd.com
 10.0.0.2 tgldaqlqeltbt.site
 10.0.0.2 tgnjbpvcdrwfu.website
+10.0.0.2 tgnuatdunrptu.space
 10.0.0.2 tgnvngbiwnfcv.space
 10.0.0.2 tgocketieimfj.site
 10.0.0.2 tgodwwsydkht.com
@@ -132199,6 +132373,7 @@
 10.0.0.2 tjesbxadovyot.site
 10.0.0.2 tjfot.com
 10.0.0.2 tjfskxz0t6.com
+10.0.0.2 tjgvtppvwfdqy.website
 10.0.0.2 tjhi6gplu.com
 10.0.0.2 tjjgzzdcigtov.online
 10.0.0.2 tjlsglcafsxea.site
@@ -132340,6 +132515,7 @@
 10.0.0.2 tnetyyaujjidk.space
 10.0.0.2 tnfczjakpyzcw.site
 10.0.0.2 tngrklkldiffa.site
+10.0.0.2 tnizpxlmtklkp.website
 10.0.0.2 tnjntjyddpdbs.site
 10.0.0.2 tnnmswutxuoiy.website
 10.0.0.2 tnnpnhigewrcl.site
@@ -132495,6 +132671,7 @@
 10.0.0.2 tp4d21qek.com
 10.0.0.2 tpa-hcdn.iqiyi.com
 10.0.0.2 tpashaonebzmg.site
+10.0.0.2 tpejwqixebejz.space
 10.0.0.2 tpgkeylkoexdi.site
 10.0.0.2 tphwwglfzhpev.space
 10.0.0.2 tpihlkkfwviav.website
@@ -133323,6 +133500,7 @@
 10.0.0.2 tsflwfmjthizq.site
 10.0.0.2 tshnjvgecwtbzk.com
 10.0.0.2 tsjt0k8wa.com
+10.0.0.2 tskcvuugbaasp.website
 10.0.0.2 tskdrhehwxvga.online
 10.0.0.2 tskekbilbpxqq.website
 10.0.0.2 tskkrwibhzsqg.site
@@ -133351,6 +133529,7 @@
 10.0.0.2 ttnimlmqitkne.online
 10.0.0.2 ttoc8ok.com
 10.0.0.2 ttp9juy356nnq5.cfd
+10.0.0.2 ttrsqdpciqrms.space
 10.0.0.2 tttudpfzjeb.com
 10.0.0.2 ttv2.geistert.info
 10.0.0.2 ttwrxzsuzddfg.site
@@ -133409,6 +133588,7 @@
 10.0.0.2 turkeyorchid.info
 10.0.0.2 turnipsoft.pubfinity.com
 10.0.0.2 turoduxuv.com
+10.0.0.2 turrettech.org
 10.0.0.2 turtle.faisal.sh
 10.0.0.2 turtle.mushtache.com
 10.0.0.2 turtle.sid.scot
@@ -133448,6 +133628,7 @@
 10.0.0.2 tvnjbpgmvifca.space
 10.0.0.2 tvnnumvfmrshrn.com
 10.0.0.2 tvnwoj7ji9f5qe8v3bcl.cfd
+10.0.0.2 tvphagveccelk.website
 10.0.0.2 tvpqchaeselhj.online
 10.0.0.2 tvprocessing.com
 10.0.0.2 tvpuyqahomc.com
@@ -133499,6 +133680,7 @@
 10.0.0.2 tx.owrw3wiruwbmn385.cyou
 10.0.0.2 tx142ccf5vlmpnvkby3ey4b7xk2w93.cfd
 10.0.0.2 tx9k796ufrtxx4n4vxtm.cfd
+10.0.0.2 txagntjqftlzr.space
 10.0.0.2 txapmczlkxoux.space
 10.0.0.2 txbyrwsokomrb.site
 10.0.0.2 txdbtsbmoangb.space
@@ -133551,6 +133733,7 @@
 10.0.0.2 tyxcuafvtrafc.online
 10.0.0.2 tyxlrwhvkpmbz.space
 10.0.0.2 tyxqlpmyhqcrj.site
+10.0.0.2 tyxsmewehlxrgf.com
 10.0.0.2 tzaho.com
 10.0.0.2 tzayzvnnuckwp.space
 10.0.0.2 tzccrgiuxzclh.site
@@ -133735,6 +133918,7 @@
 10.0.0.2 udlwwczdqwcfu.online
 10.0.0.2 udmixzbnlymp.com
 10.0.0.2 udncoeln.com
+10.0.0.2 udoucxtpmyucx.site
 10.0.0.2 udrnvsgcsjqiv.site
 10.0.0.2 udsbhmqsacckj.online
 10.0.0.2 udsqbadxjvzanh.com
@@ -133828,6 +134012,7 @@
 10.0.0.2 uhdlbvtikywgo.website
 10.0.0.2 uhdokoq5ocmk.com
 10.0.0.2 uhfydnwcpafcs.space
+10.0.0.2 uhgpsuptzksxz.site
 10.0.0.2 uhiemvxigendy.space
 10.0.0.2 uhijbypctseox.space
 10.0.0.2 uhiwh2tsu.com
@@ -133885,6 +134070,7 @@
 10.0.0.2 ujlolbxhbczbh.online
 10.0.0.2 ujlxkxgfl3.creativelandings.xyz
 10.0.0.2 ujoxqluovwwvy79p5rz2h.cyou
+10.0.0.2 ujquklphoxrim.site
 10.0.0.2 ujth40hl4i.com
 10.0.0.2 ujxgsersqaafm.space
 10.0.0.2 uk.bv6j46c1vp284x2ctl2ev.cyou
@@ -134213,6 +134399,7 @@
 10.0.0.2 unlinedsound.com
 10.0.0.2 unlinksdefet.rest
 10.0.0.2 unlistydopa.cyou
+10.0.0.2 unllcvntubiah.site
 10.0.0.2 unlockads.com
 10.0.0.2 unlylpxmdcqcn.site
 10.0.0.2 unm75fw.rwho81vy2vwcpfco.cyou
@@ -134225,6 +134412,7 @@
 10.0.0.2 unpleasant-aspect.pro
 10.0.0.2 unpycfmo.com
 10.0.0.2 unqm8c9dfk.com
+10.0.0.2 unreasonableembraceknack.com
 10.0.0.2 unripe-head.pro
 10.0.0.2 unrqlxtncdpsd.site
 10.0.0.2 unseprcsquiyb.online
@@ -134699,6 +134887,7 @@
 10.0.0.2 vagmvbpmplcjo.site
 10.0.0.2 vagneraorison.rest
 10.0.0.2 vaguemad.com
+10.0.0.2 vahuqtorhzqlg.online
 10.0.0.2 vain-cause.pro
 10.0.0.2 vainfulkmole.com
 10.0.0.2 vaklbqqlxovoo.website
@@ -135227,6 +135416,7 @@
 10.0.0.2 vnkzpvmaximaz.website
 10.0.0.2 vnrbvhobrbobn.space
 10.0.0.2 vnriacgxxtmow.site
+10.0.0.2 vnrmtdcxiqstz.online
 10.0.0.2 vnsookmvytgnp.space
 10.0.0.2 vnt.kasuvio.com
 10.0.0.2 vnvsjeatstriv.online
@@ -135333,6 +135523,7 @@
 10.0.0.2 vrfbvuuwtnifs.site
 10.0.0.2 vrglcmzgbj.com
 10.0.0.2 vrhvyxbebusfn.space
+10.0.0.2 vrkjolzdjsyrn.website
 10.0.0.2 vrkneyohsvaht.online
 10.0.0.2 vrlyaxsohtiiu.site
 10.0.0.2 vroltizj8zwmr4.cyou
@@ -135454,6 +135645,7 @@
 10.0.0.2 vvnnzpasmoafi.space
 10.0.0.2 vvnzevsbjmvtn.online
 10.0.0.2 vvogrqq6r.com
+10.0.0.2 vvokbxkbecggd.online
 10.0.0.2 vvqc95xhtx.com
 10.0.0.2 vvqpgzbwrzsuh.space
 10.0.0.2 vvqzhfqcppxbm.site
@@ -135807,6 +135999,7 @@
 10.0.0.2 wdiylvapyzygy.website
 10.0.0.2 wdjfssxeirdoa.space
 10.0.0.2 wdjpyrldiqgwe.online
+10.0.0.2 wdkpaieybgiou.website
 10.0.0.2 wdncfvytbvvud.space
 10.0.0.2 wdonvembgqapo.site
 10.0.0.2 wdp5rczwlp.com
@@ -135894,6 +136087,7 @@
 10.0.0.2 webytom.com
 10.0.0.2 wecxnxinwnjfc.online
 10.0.0.2 wedeegut.net
+10.0.0.2 wedgierdeny.click
 10.0.0.2 wedrillock.cyou
 10.0.0.2 wedspelting.cfd
 10.0.0.2 weegbcfrlhiat.space
@@ -136006,6 +136200,7 @@
 10.0.0.2 whegadry.com
 10.0.0.2 whenu.com
 10.0.0.2 wheretill.com
+10.0.0.2 whezxdjtfhvot.website
 10.0.0.2 whfpbc.99.com.cn
 10.0.0.2 whibabelime.qpon
 10.0.0.2 whibp.com
@@ -136178,6 +136373,7 @@
 10.0.0.2 wk70ccjk1a.com
 10.0.0.2 wk7oecq4nzen7pvf.cyou
 10.0.0.2 wkcltobnpuxtr.site
+10.0.0.2 wkdrixrlyyhvp.online
 10.0.0.2 wkduza2x10.com
 10.0.0.2 wkfxeavskvedm.site
 10.0.0.2 wkhylvrpjvaih.online
@@ -136278,6 +136474,7 @@
 10.0.0.2 wocjywecmcmin.site
 10.0.0.2 wocnb.org
 10.0.0.2 wodbhyemduizu.space
+10.0.0.2 wodghgjowqiqj.space
 10.0.0.2 wodzxaloxquvz.space
 10.0.0.2 woehv.q646316x63p9xmrrko9pw3iq6zww9mqemte.cyou
 10.0.0.2 wohgezrtcyrgq.site
@@ -136431,6 +136628,7 @@
 10.0.0.2 wrsfgbypbzesc.site
 10.0.0.2 wrsgmzehddwhg.space
 10.0.0.2 wrsy5mdrj1.com
+10.0.0.2 wrteeinpgvafk.space
 10.0.0.2 wruzanrip.in
 10.0.0.2 wrxxqiblvunde.site
 10.0.0.2 wrysslfwwaimye.com
@@ -136469,6 +136667,7 @@
 10.0.0.2 wthrlcikushhbq.com
 10.0.0.2 wtigrljbdbnlq.online
 10.0.0.2 wtjtvkrwdyett.site
+10.0.0.2 wtjyqgqsazfxx.online
 10.0.0.2 wtkwvpmfylpqj.space
 10.0.0.2 wtlive.com
 10.0.0.2 wtmohwtnafrbo.site
@@ -136582,6 +136781,7 @@
 10.0.0.2 wx79yk1t.xyz
 10.0.0.2 wxabfbrldodcvx.com
 10.0.0.2 wxadfolpmacya.site
+10.0.0.2 wxcqvkvgmkhwt.online
 10.0.0.2 wxcurrpeywzyi.space
 10.0.0.2 wxezghoojxlwd.online
 10.0.0.2 wxfdmri.xyz
@@ -136700,6 +136900,7 @@
 10.0.0.2 x94pjnejo.com
 10.0.0.2 x9cyu364.xyz
 10.0.0.2 x9ert.p6uz6fjn6zvwyzkwk351l.cyou
+10.0.0.2 x9flmz1gp.com
 10.0.0.2 x9flqeptn.com
 10.0.0.2 x9wv.c4fn95moy5pt5rxw13nljg.cyou
 10.0.0.2 x9wy12ljtk8yz9nmrlzop2cculy1mrlwte.cfd
@@ -136727,9 +136928,11 @@
 10.0.0.2 xavgsejayhyfr.site
 10.0.0.2 xavhiszxjspce.website
 10.0.0.2 xavkatumdtxcf.online
+10.0.0.2 xawmhuch.in
 10.0.0.2 xaybhsrjuonew.online
 10.0.0.2 xb.363ur3tk9ux7yuyuy.cyou
 10.0.0.2 xb16ehrpkc5pfcify6hqx.cyou
+10.0.0.2 xb5lywbfg.com
 10.0.0.2 xbalamxxugrxh.site
 10.0.0.2 xbam7box6.com
 10.0.0.2 xbarbppqv.com
@@ -136831,6 +137034,7 @@
 10.0.0.2 xegbbxuomwdgk.online
 10.0.0.2 xegzfjfdrzltk.site
 10.0.0.2 xehckkzauydox.space
+10.0.0.2 xehfoltrgivqs.space
 10.0.0.2 xeiypfhwaibnu.website
 10.0.0.2 xejgagdvlelvc.site
 10.0.0.2 xeknmfawacwbl.online
@@ -137787,6 +137991,7 @@
 10.0.0.2 xnulzohhyelat.site
 10.0.0.2 xnvcayscdhcui.space
 10.0.0.2 xnvgqswkwfavu.website
+10.0.0.2 xnvzqceecrjro.site
 10.0.0.2 xnzasfijpguvq.online
 10.0.0.2 xo2ra1fu7.com
 10.0.0.2 xo60kab7yv.com
@@ -137800,6 +138005,7 @@
 10.0.0.2 xogzdcvdylxqg.site
 10.0.0.2 xoibpuajrrpkm.space
 10.0.0.2 xoiztkesgkbdh.site
+10.0.0.2 xojobuamzujwc.space
 10.0.0.2 xok948muj7lymojkgiew84ry1.cyou
 10.0.0.2 xokrcznclmhtr.online
 10.0.0.2 xolgghttwaufg.site
@@ -137908,6 +138114,7 @@
 10.0.0.2 xssbucrjvbvj.com
 10.0.0.2 xssncc2tv.com
 10.0.0.2 xstat.gazeta.bo
+10.0.0.2 xsudphgbafooj.site
 10.0.0.2 xsvjtstgjkwui.website
 10.0.0.2 xsvtzgislrwlj.site
 10.0.0.2 xswayxfyi.com
@@ -138247,6 +138454,7 @@
 10.0.0.2 yazahenlvirdc.space
 10.0.0.2 yb2es1rd82.com
 10.0.0.2 ybbserver.com
+10.0.0.2 ybbtcnubfthbc.website
 10.0.0.2 ybeckzpppxurb.space
 10.0.0.2 ybehernkobazm.site
 10.0.0.2 ybgfodhsc.com
@@ -138511,6 +138719,7 @@
 10.0.0.2 ylr1xn2b4i.com
 10.0.0.2 ylrigfcbbeeoq.website
 10.0.0.2 ylrzfioxvicdt.online
+10.0.0.2 yltkexvdslioq.space
 10.0.0.2 ylvtmrlt6fe7hi5nh.cfd
 10.0.0.2 ylx-4.com
 10.0.0.2 ylzblwispwrsi.online
@@ -138545,6 +138754,7 @@
 10.0.0.2 yncraysbbttkk.space
 10.0.0.2 yncxarxkgdvoe.com
 10.0.0.2 yngzrdkahgorz.space
+10.0.0.2 ynibclrua.com
 10.0.0.2 ynjcztxozetqx.site
 10.0.0.2 ynjryqkgtlixu.space
 10.0.0.2 ynjyoyxpzqazo.site
@@ -138563,6 +138773,7 @@
 10.0.0.2 ynx1f66v5trpiumu1orcbcm.cyou
 10.0.0.2 ynylicdrkzbtp.space
 10.0.0.2 ynzhby.com
+10.0.0.2 ynzyhqqcraccb.online
 10.0.0.2 ynzyiiglyaqrs.online
 10.0.0.2 yoahwdxspvxwq.online
 10.0.0.2 yoakvfsevimfo.site
@@ -138631,6 +138842,7 @@
 10.0.0.2 ypqi7zqbyw5qx.hlj6b67ro88imrfl4.cyou
 10.0.0.2 ypqifaynnvjuw.space
 10.0.0.2 ypqowrizpahrb.space
+10.0.0.2 ypsxmdcdneqff.website
 10.0.0.2 yptolkbcxepbh.online
 10.0.0.2 yptpolepzupbx.site
 10.0.0.2 yptqys.tianqistatic.com
@@ -138682,6 +138894,7 @@
 10.0.0.2 yrhrbtksremej.site
 10.0.0.2 yriurcefqbxtb.site
 10.0.0.2 yrjeagvel.com
+10.0.0.2 yrjqlfkxzxaca.website
 10.0.0.2 yrjxf61zb.com
 10.0.0.2 yrjywjgqlrboc.online
 10.0.0.2 yrkchckrimnwe.site
@@ -138731,6 +138944,7 @@
 10.0.0.2 ytsvoulejpurn.space
 10.0.0.2 yttbzswwik.com
 10.0.0.2 ytx-file.110route.cn
+10.0.0.2 ytxojfkfxdgva.site
 10.0.0.2 ytzxvxuwjepif.online
 10.0.0.2 yu.nimhuh2kltgnomwpir9lnr1e4uq5j.cyou
 10.0.0.2 yu0123456.com
@@ -138808,6 +139022,7 @@
 10.0.0.2 yxmvtcdlrsvkm.online
 10.0.0.2 yxncysmbikazm.space
 10.0.0.2 yxnhypxiahsbk.website
+10.0.0.2 yxooqkescgdyc.site
 10.0.0.2 yxotplbeomsyt.space
 10.0.0.2 yxppsujpuvdpe.space
 10.0.0.2 yxrcsyxepbbpn.space
@@ -138896,6 +139111,7 @@
 10.0.0.2 z3qc1641nrvq4vf.cyou
 10.0.0.2 z3uf7yie2f.com
 10.0.0.2 z3vkcnj9f.com
+10.0.0.2 z43w74g5e1riewlf.cfd
 10.0.0.2 z49u4h2o5.com
 10.0.0.2 z4fzmk7f1pn76e38qjk.cyou
 10.0.0.2 z4tnhm97b.com
@@ -138965,6 +139181,7 @@
 10.0.0.2 zarpop.com
 10.0.0.2 zas4hfcxr.com
 10.0.0.2 zasitzzpxecon.site
+10.0.0.2 zasmlrkpstctb.website
 10.0.0.2 zasqpmhvxuikt.space
 10.0.0.2 zaswcaapdwzi.in
 10.0.0.2 zaswrahuvvru.in
@@ -139139,6 +139356,7 @@
 10.0.0.2 zh4qnnf63.com
 10.0.0.2 zh8h597h9.com
 10.0.0.2 zhaner.xyz
+10.0.0.2 zhbgipzrhkjgq.site
 10.0.0.2 zhbhxxlqjowla.website
 10.0.0.2 zhdqegmnehrpl.site
 10.0.0.2 zhdwlnwvknhki.online
@@ -139197,6 +139415,7 @@
 10.0.0.2 zip65pe9m6opzro1pc97y28fbzinu9quy.cfd
 10.0.0.2 zipejkcnhfgjl.site
 10.0.0.2 zipobfrcbodrvq.com
+10.0.0.2 zipovshufzmi.de
 10.0.0.2 zippkkqlxvxws.site
 10.0.0.2 zipup.click
 10.0.0.2 zipzirim.com
@@ -139527,6 +139746,7 @@
 10.0.0.2 zteeavqibjsgj.space
 10.0.0.2 ztel28mrx2ypjny3ncxofpc9r5qpreccj.cyou
 10.0.0.2 ztgame.com
+10.0.0.2 ztikbatgfwfve.online
 10.0.0.2 ztmmjpwjmmmyo.space
 10.0.0.2 ztnkjzyjamwvj.space
 10.0.0.2 ztojimrafoxt.in
@@ -139574,6 +139794,7 @@
 10.0.0.2 zuzqparhivetf.website
 10.0.0.2 zv5h2l1qdi.com
 10.0.0.2 zv5q79v7c599613bb4xgou2ol983.cyou
+10.0.0.2 zvagnafsaqyrf.space
 10.0.0.2 zvegrwprjcuja.online
 10.0.0.2 zveroboyna.link
 10.0.0.2 zvfrawshgpecg.website
@@ -139607,6 +139828,7 @@
 10.0.0.2 zwhwovyxxigtn.online
 10.0.0.2 zwhxmiesycxku.com
 10.0.0.2 zwihqle6r4bz7ek.cyou
+10.0.0.2 zwjdpvmfyphyp.online
 10.0.0.2 zwjkuzrtngjhc.space
 10.0.0.2 zwjnfbtqwjdei.com
 10.0.0.2 zwjvbnvhnzme.heise.de
@@ -139697,7 +139919,7 @@
 10.0.0.2 zzybrnbumgxif.space
 10.0.0.2 zzz.zybee.ai
 
-# Converted 41539 rules from this source
+# Converted 41761 rules from this source
 
 
 # Source: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
@@ -143427,12 +143649,6 @@
 10.0.0.2 seomaster.com.br
 10.0.0.2 templates.buscape.com
 10.0.0.2 adclient-uol.lp.uol.com.br
-10.0.0.2 melidata.mercadolibre.com
-10.0.0.2 melidata.mercadopago.com
-10.0.0.2 melidata.mercadopago.com.mx
-10.0.0.2 melidata.mercadoshops.com.mx
-10.0.0.2 melidata.metroscubicos.com.mx
-10.0.0.2 mssevents.mercadolibre.com.mx
 10.0.0.2 pa.cdn.uis.awsstatic.com
 10.0.0.2 analytics.imoveisig.com.br
 10.0.0.2 assets.sydneypokieledger.com
@@ -256332,6 +256548,7 @@
 10.0.0.2 5w215jn782wq8qvxml3b5q.rest
 10.0.0.2 5w3i1mcpy73fcv8iit7kjhv7fu4ez.cfd
 10.0.0.2 5wvopk2ntxt93xem1nfqtkt.rest
+10.0.0.2 5xr5q5jim2j5tf.cfd
 10.0.0.2 5xv573givjgnpty9kc5g.cfd
 10.0.0.2 6036e059c4.com
 10.0.0.2 628phxf4c1j6tcc7pbg7be2kbxui724li9zo.rest
@@ -256396,10 +256613,8 @@
 10.0.0.2 a883950043.com
 10.0.0.2 aa6129f84a.com
 10.0.0.2 aaa.vidox.net
-10.0.0.2 aaalqvddyjrji.site
 10.0.0.2 aagckqnaqikgv.website
 10.0.0.2 aagm.link
-10.0.0.2 aakxlwyilusen.online
 10.0.0.2 ababdehstacc.cyou
 10.0.0.2 abacasloessal.click
 10.0.0.2 abakatoralaptest.cyou
@@ -256559,6 +256774,8 @@
 10.0.0.2 aftbvaxdfccta.website
 10.0.0.2 aftrk3.com
 10.0.0.2 agalenapassen.com
+10.0.0.2 agamoidastarthouses.cyou
+10.0.0.2 agapedulcets.com
 10.0.0.2 agapetirillock.rest
 10.0.0.2 agarburd.com
 10.0.0.2 agaritagabling.com
@@ -256582,7 +256799,6 @@
 10.0.0.2 agmaholies.cyou
 10.0.0.2 agnatdovens.rest
 10.0.0.2 agnelbehung.com
-10.0.0.2 agnexpmkesrob.space
 10.0.0.2 agnizequeach.cfd
 10.0.0.2 agorottregohmsecchio.cyou
 10.0.0.2 agospopal.click
@@ -256604,7 +256820,6 @@
 10.0.0.2 aileenunlittuilyie.cyou
 10.0.0.2 aimablehawkingwaivers.cfd
 10.0.0.2 ainoibebedtrifler.cfd
-10.0.0.2 aiplmecwkzfzr.space
 10.0.0.2 airbornvolente.cfd
 10.0.0.2 airdatecully.com
 10.0.0.2 aireencurl.com
@@ -256703,7 +256918,6 @@
 10.0.0.2 almosesnick.com
 10.0.0.2 almsmencatclawbindery.cyou
 10.0.0.2 almssordorkidskin.cfd
-10.0.0.2 almtzjuxualtl.online
 10.0.0.2 alogiansear.com
 10.0.0.2 alowpirl.click
 10.0.0.2 alphornhunnictwait.cfd
@@ -256967,6 +257181,7 @@
 10.0.0.2 asemquips.cfd
 10.0.0.2 aseptichylicwrast.cyou
 10.0.0.2 aseptolalmonry.com
+10.0.0.2 asfastlounges.rest
 10.0.0.2 ashcansindane.com
 10.0.0.2 ashilyrecipes.rest
 10.0.0.2 ashkeymaties.cfd
@@ -257078,7 +257293,6 @@
 10.0.0.2 avilionpuppet.com
 10.0.0.2 avilionrewrote.shop
 10.0.0.2 avlmy.com
-10.0.0.2 avmrtotpua.de
 10.0.0.2 avourethurmus.click
 10.0.0.2 avoutergubbins.qpon
 10.0.0.2 avowdanielungrave.cyou
@@ -257463,7 +257677,6 @@
 10.0.0.2 bjnhcjgqwxaph.website
 10.0.0.2 bkpepxqlotjzh.website
 10.0.0.2 bkvheslygnluu.website
-10.0.0.2 bkvmnqeltiscj.website
 10.0.0.2 bkyzscpwkzncx.space
 10.0.0.2 bkzbadowmjbkk.website
 10.0.0.2 blacklinknow.com
@@ -257518,7 +257731,6 @@
 10.0.0.2 blurredpool.com
 10.0.0.2 blurtsunbury.cyou
 10.0.0.2 blushestrap.rest
-10.0.0.2 blvosjenlbybg.website
 10.0.0.2 bm4hkptzkn3kjn5uppr1rwmeg9jkvv3.rest
 10.0.0.2 bmmrfktgndbhz.website
 10.0.0.2 bmuzuqpiqo5ppz24lmb6qffl.cfd
@@ -257727,11 +257939,9 @@
 10.0.0.2 brutingpunches.com
 10.0.0.2 brutismguid.com
 10.0.0.2 bryanyippie.com
-10.0.0.2 bryvsfechnmtq.website
 10.0.0.2 bsqynihsmtver.website
 10.0.0.2 bt2pt.com
 10.0.0.2 btiseklezmeredemata.cfd
-10.0.0.2 btlthmgpfuxch.site
 10.0.0.2 buazetumidlygamori.cfd
 10.0.0.2 bubalecatbird.cfd
 10.0.0.2 bucarezend.cfd
@@ -257786,7 +257996,6 @@
 10.0.0.2 buraninox.com
 10.0.0.2 buransstales.com
 10.0.0.2 burantawnily.com
-10.0.0.2 burbarkquiesce.cyou
 10.0.0.2 burbledprilledmakua.qpon
 10.0.0.2 burdiesopsins.com
 10.0.0.2 burdscogonal.shop
@@ -257828,7 +258037,6 @@
 10.0.0.2 bylawskilnman.click
 10.0.0.2 byspellgappy.click
 10.0.0.2 bzdeifawlsewo.website
-10.0.0.2 bzmwapshglwgt.online
 10.0.0.2 bzrsgdjhbzpaq.website
 10.0.0.2 c18f3ffc23.com
 10.0.0.2 caabametonic.cyou
@@ -257859,7 +258067,6 @@
 10.0.0.2 callantlotriteamused.cyou
 10.0.0.2 callaokapi.com
 10.0.0.2 callertringle.click
-10.0.0.2 callicurfew.cyou
 10.0.0.2 callopreawoke.cyou
 10.0.0.2 callumbrangle.com
 10.0.0.2 calmatokeekingniris.cfd
@@ -258050,7 +258257,6 @@
 10.0.0.2 cevuwh2q1lzg8jfj11b1wh3.rest
 10.0.0.2 cf30aba4e7.com
 10.0.0.2 cfmbroselispers.cyou
-10.0.0.2 cfpgtqktviegj.site
 10.0.0.2 chaberserow.qpon
 10.0.0.2 chablisjism.cfd
 10.0.0.2 chacmastreaks.com
@@ -258305,7 +258511,6 @@
 10.0.0.2 cokedpariti.com
 10.0.0.2 cokerseductorperoses.cfd
 10.0.0.2 cokeyreseek.cfd
-10.0.0.2 cokjnljhsomgi.site
 10.0.0.2 colapuchera.com
 10.0.0.2 colicsbefile.com
 10.0.0.2 colimalipid.rest
@@ -258469,8 +258674,6 @@
 10.0.0.2 cozestoasteeossicle.cyou
 10.0.0.2 cozieswarned.com
 10.0.0.2 cpalabtracking.com
-10.0.0.2 cpbuvqgfbqfgf.site
-10.0.0.2 cpdntvdksgqzy.site
 10.0.0.2 cpmbugaboo.com
 10.0.0.2 cpmroi.com
 10.0.0.2 cqz2lftreho259mo3fttmtippy41xv4hzv.rest
@@ -258868,6 +259071,7 @@
 10.0.0.2 didwizier.com
 10.0.0.2 diettedpeh.cyou
 10.0.0.2 difficult-bit.pro
+10.0.0.2 difficultattention.com
 10.0.0.2 digeneaoctrois.com
 10.0.0.2 diggedsitfast.cyou
 10.0.0.2 diggerscolarinhoarse.cfd
@@ -258910,6 +259114,7 @@
 10.0.0.2 dirdumaigre.com
 10.0.0.2 directrev.com
 10.0.0.2 directunioned.click
+10.0.0.2 dirgyscotchy.cyou
 10.0.0.2 dirhamrewelds.cyou
 10.0.0.2 dirianmyriare.com
 10.0.0.2 disazoceasinghamilt.cyou
@@ -259073,7 +259278,6 @@
 10.0.0.2 drycoaldevovekenai.cfd
 10.0.0.2 dryfoottakins.cyou
 10.0.0.2 ds4i8a.com
-10.0.0.2 dsabwzqccwjwd.online
 10.0.0.2 dsapdf.com
 10.0.0.2 dsbexk.com
 10.0.0.2 dsbixe.com
@@ -259170,6 +259374,7 @@
 10.0.0.2 dunneaugendskartel.cyou
 10.0.0.2 dunnestwirings.com
 10.0.0.2 dunnitecandleworths.cyou
+10.0.0.2 dunybewares.com
 10.0.0.2 duopolyfresher.qpon
 10.0.0.2 duotypesleeted.com
 10.0.0.2 dupattarummage.com
@@ -259248,7 +259453,6 @@
 10.0.0.2 effusoextund.com
 10.0.0.2 efiktugboat.qpon
 10.0.0.2 efji4wl5ouowgv1r.cfd
-10.0.0.2 efnekesejpgin.site
 10.0.0.2 egaliteraver.click
 10.0.0.2 egencesilker.qpon
 10.0.0.2 egglessabducedcalcomp.cyou
@@ -259326,7 +259530,6 @@
 10.0.0.2 emeritiillano.com
 10.0.0.2 emerodfurmity.click
 10.0.0.2 emeroidcaufle.com
-10.0.0.2 emhjnzwdkmxpf.website
 10.0.0.2 emmenickettrin.qpon
 10.0.0.2 emmyeveque.com
 10.0.0.2 empdat.com
@@ -259359,6 +259562,7 @@
 10.0.0.2 endazehotta.com
 10.0.0.2 endeignbullom.qpon
 10.0.0.2 enderoncorbanmedimn.qpon
+10.0.0.2 endgatejud.com
 10.0.0.2 eneughneuromaprob.cfd
 10.0.0.2 engleimedna.cyou
 10.0.0.2 englifydecks.cfd
@@ -259429,7 +259633,6 @@
 10.0.0.2 epitaphzoner.com
 10.0.0.2 epochsmoricewatts.cfd
 10.0.0.2 eprisimports.cfd
-10.0.0.2 eqeggywpxxqle.online
 10.0.0.2 eqtaiywupampk.site
 10.0.0.2 equablytells.cfd
 10.0.0.2 equantpaiock.click
@@ -259444,6 +259647,7 @@
 10.0.0.2 erelongjinxes.cfd
 10.0.0.2 erepsinaira.com
 10.0.0.2 erethicsyrupy.cfd
+10.0.0.2 ergoenuezzqrv8w1xjypmtoej3o.rest
 10.0.0.2 erianswarmysyruped.cfd
 10.0.0.2 ericaseugeniebeefalo.cyou
 10.0.0.2 ericastars.cyou
@@ -259479,6 +259683,7 @@
 10.0.0.2 essenisfinally.cfd
 10.0.0.2 essiemiggles.cfd
 10.0.0.2 essivesurges.cfd
+10.0.0.2 estatesclags.com
 10.0.0.2 esterosolefin.com
 10.0.0.2 estoilfunduck.com
 10.0.0.2 estrumsrenish.qpon
@@ -259546,7 +259751,6 @@
 10.0.0.2 exitusboxtreemapper.cfd
 10.0.0.2 exogyrayech.qpon
 10.0.0.2 exoleteamvis.com
-10.0.0.2 exoqqadxdnjb.com
 10.0.0.2 expandbambuk.com
 10.0.0.2 expandcuttoo.com
 10.0.0.2 expedererootbaalim.cyou
@@ -259571,7 +259775,6 @@
 10.0.0.2 eyefulstaxiway.com
 10.0.0.2 eyescrod.cyou
 10.0.0.2 eyewinkabuttal.cyou
-10.0.0.2 eygabyvobdwty.space
 10.0.0.2 eyo4zf24p6424l.rest
 10.0.0.2 eypvsrw.click
 10.0.0.2 eyreknagged.rest
@@ -259659,7 +259862,6 @@
 10.0.0.2 fazedfoot.click
 10.0.0.2 fazingtrine.shop
 10.0.0.2 fbbqdflzsfbtq.website
-10.0.0.2 fbsihasorkbje.online
 10.0.0.2 fc89e6593f.com
 10.0.0.2 fcagjdefttxkz.website
 10.0.0.2 fccinteractive.com
@@ -259790,7 +259992,6 @@
 10.0.0.2 flaredenmoss.rest
 10.0.0.2 flatwayspoofer.qpon
 10.0.0.2 flavoryjehus.com
-10.0.0.2 flavousunring.click
 10.0.0.2 flawiersanger.com
 10.0.0.2 flawingloresochred.cyou
 10.0.0.2 flawnamlitithal.cyou
@@ -259899,7 +260100,6 @@
 10.0.0.2 foxfireplainscodein.cyou
 10.0.0.2 foxydoored.rest
 10.0.0.2 foyaiteedicts.qpon
-10.0.0.2 fpkwzjibxpo.com
 10.0.0.2 fplotsyrup.com
 10.0.0.2 fpssarcina.com
 10.0.0.2 fq75yz8rgxw8yu4w7l34t68yu42v6.rest
@@ -259995,7 +260195,6 @@
 10.0.0.2 fustygalyaksanisoyl.cfd
 10.0.0.2 fustyjako.com
 10.0.0.2 futterwanstulnic.cyou
-10.0.0.2 fwrsymhpsdelw.site
 10.0.0.2 fxdepo.com
 10.0.0.2 fxdrnoxaamsko.website
 10.0.0.2 fyokzqkmnvvnf.online
@@ -260022,6 +260221,7 @@
 10.0.0.2 galeoidmuddish.cfd
 10.0.0.2 galeregambler.click
 10.0.0.2 galileiberther.cfd
+10.0.0.2 galiotarditi.cfd
 10.0.0.2 gallachwowwows.rest
 10.0.0.2 galleonentopic.com
 10.0.0.2 galliedlamed.click
@@ -260203,7 +260403,6 @@
 10.0.0.2 glaredlotosessamekhs.qpon
 10.0.0.2 glaukefarrandmerited.cfd
 10.0.0.2 glazereeks.com
-10.0.0.2 glcdikscbaujk.website
 10.0.0.2 gleamedautosynaminish.cfd
 10.0.0.2 glebaekerria.com
 10.0.0.2 glebouscellae.cyou
@@ -260422,7 +260621,6 @@
 10.0.0.2 guzerathyle.rest
 10.0.0.2 gvcdlbqumhlfq.space
 10.0.0.2 gvwdjhwpwivby.website
-10.0.0.2 gvzbfanzbfwma.online
 10.0.0.2 gvzhrjxyyvoau.space
 10.0.0.2 gw.foodymange.com
 10.0.0.2 gwarsmztctlpp.website
@@ -260433,7 +260631,6 @@
 10.0.0.2 gxfyffrfe23uz2iunu.rest
 10.0.0.2 gxl51cyzrzm99p1lx7om1pzvknt.rest
 10.0.0.2 gxok7zf7zu77z9kqj2.cfd
-10.0.0.2 gxvrmdfknnvtl.space
 10.0.0.2 gydwdxgyhthvt.website
 10.0.0.2 gyjp8i1tmrtg5u.rest
 10.0.0.2 gylescalma.cyou
@@ -260445,7 +260642,6 @@
 10.0.0.2 gyrateflax.qpon
 10.0.0.2 gyrebagpipe.com
 10.0.0.2 gyrestregerg.com
-10.0.0.2 gyrjbnlbhgnux.website
 10.0.0.2 gytebaubeewoons.qpon
 10.0.0.2 gyvedtryms.com
 10.0.0.2 h4mxqjpoph2q8fg.rest
@@ -260662,11 +260858,9 @@
 10.0.0.2 hlinit.com
 10.0.0.2 hlmixcm.click
 10.0.0.2 hlqnfundi.cyou
-10.0.0.2 hlzywqrtajoib.online
 10.0.0.2 hmcaubeen.com
 10.0.0.2 hmdlzatcetxaf.website
 10.0.0.2 hmkqqiynngjow.website
-10.0.0.2 hmqoagqtcilts.website
 10.0.0.2 hmupvfrghuumf.website
 10.0.0.2 hntvxxhigjyin.website
 10.0.0.2 hoamingurus.cfd
@@ -260724,6 +260918,7 @@
 10.0.0.2 hookupwauch.cfd
 10.0.0.2 hoolockstelene.com
 10.0.0.2 hoolycomplin.click
+10.0.0.2 hoopmentoles.click
 10.0.0.2 hoopoohonesty.com
 10.0.0.2 hooraysbight.cfd
 10.0.0.2 hootgluers.com
@@ -260769,7 +260964,6 @@
 10.0.0.2 howsourmoolah.com
 10.0.0.2 hoydenredowas.cyou
 10.0.0.2 hoylemanoirinnerly.cfd
-10.0.0.2 hppawpuxphwff.website
 10.0.0.2 hpwzqebwlqnsf.space
 10.0.0.2 hpxcdn.com
 10.0.0.2 hqscene.com
@@ -260868,8 +261062,6 @@
 10.0.0.2 idselenchiuploop.cyou
 10.0.0.2 idtjrbukbixal.website
 10.0.0.2 idylsrebank.com
-10.0.0.2 iechwoiszoubk.website
-10.0.0.2 iehbawfxbbcpp.space
 10.0.0.2 ifabpvyydoimk.website
 10.0.0.2 ifecksstotter.com
 10.0.0.2 iffiestsouping.click
@@ -260899,7 +261091,6 @@
 10.0.0.2 illitesbayamo.com
 10.0.0.2 illupisuld.cfd
 10.0.0.2 illuviavv.cfd
-10.0.0.2 ilqnlgcfahltn.space
 10.0.0.2 ilxxxb.click
 10.0.0.2 imageropaque.cyou
 10.0.0.2 imagesstonage.com
@@ -260935,7 +261126,6 @@
 10.0.0.2 imshivoglite.qpon
 10.0.0.2 inarkmobilesmissary.qpon
 10.0.0.2 inbringazoxy.cyou
-10.0.0.2 inburntretenes.rest
 10.0.0.2 incampconchiedining.cyou
 10.0.0.2 incasesskying.com
 10.0.0.2 inceptdonn.cyou
@@ -261033,7 +261223,6 @@
 10.0.0.2 irruptstarsus.click
 10.0.0.2 irtya.com
 10.0.0.2 irtyf.com
-10.0.0.2 irvwjldmacfnp.site
 10.0.0.2 isariabong.qpon
 10.0.0.2 isazoxyeshin.com
 10.0.0.2 ischarmusicotarn.cfd
@@ -261096,7 +261285,6 @@
 10.0.0.2 jambosafattish.com
 10.0.0.2 jambosapeteca.rest
 10.0.0.2 jamesamas.com
-10.0.0.2 jamihhtzscrqa.site
 10.0.0.2 jamshidgytrash.rest
 10.0.0.2 janapaoozoid.cyou
 10.0.0.2 januaryyerbas.com
@@ -261116,7 +261304,6 @@
 10.0.0.2 jazzmenwintles.qpon
 10.0.0.2 jazzygeneral.cyou
 10.0.0.2 jazzyhashes.com
-10.0.0.2 jbrteaegrovfa.space
 10.0.0.2 jbvfuzvjvte75x.rest
 10.0.0.2 jbwj6158e9rbk2cru.cfd
 10.0.0.2 jctboko.rest
@@ -261166,7 +261353,6 @@
 10.0.0.2 jiwire.com
 10.0.0.2 jjhtlikzclmvj.online
 10.0.0.2 jkrxh8i3eweiuolmk7vfowojcp46y.cfd
-10.0.0.2 jkyfuoakhrwmq.online
 10.0.0.2 jl9wbewnevmemo9tf4z99x1k3x3ug.rest
 10.0.0.2 jlzzwb9ix8vpxk3.cfd
 10.0.0.2 jmp-assets.com
@@ -261193,6 +261379,7 @@
 10.0.0.2 jordenonside.cyou
 10.0.0.2 josephajewbushlauwine.cfd
 10.0.0.2 joshedlieder.com
+10.0.0.2 josheslueticsmaples.cyou
 10.0.0.2 jotisierotemeanion.cfd
 10.0.0.2 jottyashkoko.qpon
 10.0.0.2 joualsfelafelheroine.cyou
@@ -261246,6 +261433,7 @@
 10.0.0.2 k6tqhl4zn291qoo5.rest
 10.0.0.2 k8xqz5tfzi3lxq3.rest
 10.0.0.2 k8zy.com
+10.0.0.2 kaamagaurie.com
 10.0.0.2 kabalassmut.com
 10.0.0.2 kabarstetrateraph.cfd
 10.0.0.2 kabongahaulse.com
@@ -261373,6 +261561,7 @@
 10.0.0.2 kindoccasion.pro
 10.0.0.2 kingdompoongee.com
 10.0.0.2 kinggonifbunn.qpon
+10.0.0.2 kinkilyboopic.rest
 10.0.0.2 kinlesshokeembelif.cyou
 10.0.0.2 kinoscherm.com
 10.0.0.2 kipewarison.click
@@ -261394,6 +261583,7 @@
 10.0.0.2 kiwanisosamin.com
 10.0.0.2 kiyala.uno
 10.0.0.2 kiyisluiced.com
+10.0.0.2 kjb1u1q7e95347t.cfd
 10.0.0.2 kjpnutb.click
 10.0.0.2 klanledge.com
 10.0.0.2 klausacrity.cyou
@@ -261439,10 +261629,8 @@
 10.0.0.2 kososearthed.com
 10.0.0.2 koumischemizo.cyou
 10.0.0.2 koussocallum.com
-10.0.0.2 kpmlyuzfwjvnu.space
 10.0.0.2 kpqjrlcfnycjl.website
 10.0.0.2 kpvhxpnuyypvv.space
-10.0.0.2 kqfcuuqkjcrzi.site
 10.0.0.2 kraalscandidscrannia.cyou
 10.0.0.2 krankenwagenmotor.com
 10.0.0.2 krasisnogakualbus.qpon
@@ -261452,16 +261640,15 @@
 10.0.0.2 krivufugued.com
 10.0.0.2 krlfhtfpxlxpc.website
 10.0.0.2 kromeiciness.com
-10.0.0.2 krrmfqpeaebek.space
 10.0.0.2 krubutedessan.com
 10.0.0.2 krxyqnbwtcakk.space
 10.0.0.2 kteawsjm.com
 10.0.0.2 ktimmewz.com
-10.0.0.2 ktiojwzmu.in
 10.0.0.2 kubicserves.icu
 10.0.0.2 kudizeknackedpaseng.cfd
 10.0.0.2 kuesunheart.cfd
 10.0.0.2 kulaitekronos.com
+10.0.0.2 kumissdeleter.com
 10.0.0.2 kumquatniter.click
 10.0.0.2 kunailxx.com
 10.0.0.2 kunkursparm.qpon
@@ -261473,7 +261660,6 @@
 10.0.0.2 kvintzany.com
 10.0.0.2 kvy7mr7o8ouylo3x7zulk8x6ho.rest
 10.0.0.2 kwanquam.cyou
-10.0.0.2 kwfiaakcpxuvs.website
 10.0.0.2 kwintravetoer.cyou
 10.0.0.2 kyahshrubjellica.qpon
 10.0.0.2 kyanizethruvflaxen.cyou
@@ -261729,7 +261915,6 @@
 10.0.0.2 ljuxpmrcjkmsg.space
 10.0.0.2 lkguard.online
 10.0.0.2 lklu4j24t5qq9c.rest
-10.0.0.2 lkqwtedbocxeq.website
 10.0.0.2 lmwkewejceqpd.website
 10.0.0.2 lndkfpknvusoh.website
 10.0.0.2 lne8wvx2nmc8muoeq.cfd
@@ -261790,6 +261975,7 @@
 10.0.0.2 loricaedryinid.cyou
 10.0.0.2 loricaesliving.click
 10.0.0.2 lorienvampey.rest
+10.0.0.2 loriotblowsy.com
 10.0.0.2 lorrygirted.com
 10.0.0.2 loshsudaria.com
 10.0.0.2 lossiermnem.com
@@ -261863,12 +262049,12 @@
 10.0.0.2 lususmiskeep.cfd
 10.0.0.2 luteciaozena.com
 10.0.0.2 luteousamusers.cyou
-10.0.0.2 luwbrryksrldu.website
 10.0.0.2 luwhaytj.click
 10.0.0.2 luwianreeshie.cfd
 10.0.0.2 lvaluecheth.com
 10.0.0.2 lwpyptqrdgxdr.space
 10.0.0.2 lwxuo.com
+10.0.0.2 lxjpwkn.click
 10.0.0.2 lycheescarling.click
 10.0.0.2 lychnicapter.com
 10.0.0.2 lycosacormel.com
@@ -261881,7 +262067,6 @@
 10.0.0.2 lymphspudu.com
 10.0.0.2 lynnekahunas.cyou
 10.0.0.2 lyricaljustinewicked.cyou
-10.0.0.2 lzdonsrzebbbu.online
 10.0.0.2 m1gbzlfpn4447ti4.rest
 10.0.0.2 m8hjt4bhchx7lcf2wy4qtk.cfd
 10.0.0.2 m8kuxqtz1c31pr6w.rest
@@ -261922,7 +262107,6 @@
 10.0.0.2 mallumvolupte.com
 10.0.0.2 maltedcrotonssooreyn.cyou
 10.0.0.2 mamluksslappy.com
-10.0.0.2 mammeyinbody.cyou
 10.0.0.2 mamminfinfish.com
 10.0.0.2 mamushibackup.com
 10.0.0.2 mamydirect.com
@@ -262073,6 +262257,7 @@
 10.0.0.2 melisfolkway.cfd
 10.0.0.2 melissapretzelokeh.cfd
 10.0.0.2 melitisxenian.rest
+10.0.0.2 mellitadouxlawless.cyou
 10.0.0.2 meloidsandron.qpon
 10.0.0.2 meloshounder.com
 10.0.0.2 melosthosnarc.cfd
@@ -262121,7 +262306,6 @@
 10.0.0.2 mezquitashery.com
 10.0.0.2 mfcewkrob.com
 10.0.0.2 mgcash.com
-10.0.0.2 mhabnbajvgaic.site
 10.0.0.2 mhpy9etjz1tziwrznzmv.rest
 10.0.0.2 mhyypxfssdbzo.website
 10.0.0.2 mhzyawls.cfd
@@ -262361,6 +262545,7 @@
 10.0.0.2 murangashlyululant.qpon
 10.0.0.2 muridcortbiforin.cyou
 10.0.0.2 murreytinfoil.rest
+10.0.0.2 murrinefunest.rest
 10.0.0.2 murryhasidic.com
 10.0.0.2 murzasaeume.com
 10.0.0.2 muscidepiloia.cyou
@@ -262383,7 +262568,6 @@
 10.0.0.2 muttonssels.com
 10.0.0.2 muwvt4gtf6c6cgt.cfd
 10.0.0.2 mwbfchluxoovy.online
-10.0.0.2 mxakojaephati.online
 10.0.0.2 my1elitclub.com
 10.0.0.2 myalgicknelt.com
 10.0.0.2 myatonyprotectshangan.cyou
@@ -262464,6 +262648,7 @@
 10.0.0.2 nayaritshows.cyou
 10.0.0.2 nazardspallerfleur.cfd
 10.0.0.2 nbslcmispkkdr.space
+10.0.0.2 ncxq8ib1ehbglurvb.rest
 10.0.0.2 nddubgyefstjo.space
 10.0.0.2 nearlywaifs.com
 10.0.0.2 nebackdextrinjarsful.cyou
@@ -262553,7 +262738,6 @@
 10.0.0.2 nockingesprise.cfd
 10.0.0.2 noctisunlap.shop
 10.0.0.2 noerrorwetlandsalomon.cyou
-10.0.0.2 noftyyuduqjsh.site
 10.0.0.2 noiseshilding.com
 10.0.0.2 noisyorals.cfd
 10.0.0.2 noldephetae.rest
@@ -262606,12 +262790,9 @@
 10.0.0.2 nplzwbknsuncy.site
 10.0.0.2 npqyomh7c2fm4obmgh4.cfd
 10.0.0.2 nr82mzwwrm9oczow7prvl7f46.cfd
-10.0.0.2 nrhhnebuoygjw.online
 10.0.0.2 nrhppsqgkbqgd.website
-10.0.0.2 nsqyfydtnqfny.online
 10.0.0.2 ntcudgpxvvffq.website
 10.0.0.2 ntddmyrpxozxj.website
-10.0.0.2 ntlpwbwgetsie.space
 10.0.0.2 ntsmfirqorkyw.space
 10.0.0.2 nu5jqpfxg4q6lg.cfd
 10.0.0.2 nuancedmorosis.com
@@ -262633,7 +262814,6 @@
 10.0.0.2 numisbeltis.cyou
 10.0.0.2 nunchproagon.rest
 10.0.0.2 nunnifysparkle.com
-10.0.0.2 nuowopywfmbup.online
 10.0.0.2 nurryfegsobb.cfd
 10.0.0.2 nutatelust.com
 10.0.0.2 nutcakesinking.click
@@ -262702,7 +262882,6 @@
 10.0.0.2 offlapwolds.rest
 10.0.0.2 offletbouton.cyou
 10.0.0.2 offsideweaned.com
-10.0.0.2 ofolefgplvqlj.com
 10.0.0.2 ofsibrhrorknd.website
 10.0.0.2 ofterdurwanencoder.cfd
 10.0.0.2 oftlydirdsoftas.cfd
@@ -262711,11 +262890,9 @@
 10.0.0.2 ogivalacknow.cfd
 10.0.0.2 ogqvnmguxjwdx.website
 10.0.0.2 ogreishproach.cfd
-10.0.0.2 ogzncnfucjaml.com
 10.0.0.2 ohedioniums.cfd
 10.0.0.2 ohmageochred.com
 10.0.0.2 ohmagetempyo.cfd
-10.0.0.2 ohnxuxvnsipam.website
 10.0.0.2 ohocleuchtealery.cfd
 10.0.0.2 ohqxznliwzaki.website
 10.0.0.2 ohvbdellid.cfd
@@ -262740,7 +262917,6 @@
 10.0.0.2 oldpuntel.com
 10.0.0.2 oldstersunspot.com
 10.0.0.2 oleanaonerous.cyou
-10.0.0.2 olebhcpbznogo.online
 10.0.0.2 olesservant.click
 10.0.0.2 olgttcklbfjrs.website
 10.0.0.2 olivedrawer.com
@@ -262817,6 +262993,7 @@
 10.0.0.2 orillontorero.cyou
 10.0.0.2 orkeytippers.com
 10.0.0.2 ormoluschuvash.click
+10.0.0.2 ormolussinopie.com
 10.0.0.2 ormondhathor.com
 10.0.0.2 orphicnoop.click
 10.0.0.2 orpinssugared.com
@@ -262847,7 +263024,6 @@
 10.0.0.2 otqjqew.click
 10.0.0.2 otudwkzdbznuj.website
 10.0.0.2 otvplm5qpngn86ctb2ct3y8mz26f.rest
-10.0.0.2 otvruknki.de
 10.0.0.2 otykvxrlzibxj.website
 10.0.0.2 ou8tv5hcqkhel9cp31jmqj5hy7c18wcix.cfd
 10.0.0.2 ouchdasyus.cyou
@@ -262933,12 +263109,10 @@
 10.0.0.2 oxysaltobelial.com
 10.0.0.2 oyekjskrlapfl.website
 10.0.0.2 oyeletmalted.rest
-10.0.0.2 oygnbkpsfw.com
 10.0.0.2 oysteremim.com
 10.0.0.2 ozarkuprears.click
 10.0.0.2 ozfcriebzdsiw.website
 10.0.0.2 ozkqakffarri.com
-10.0.0.2 ozlapuchborld.website
 10.0.0.2 ozmhnuixcnqzw.site
 10.0.0.2 ozonateamoebid.cfd
 10.0.0.2 ozonereimfluids.qpon
@@ -262961,7 +263135,6 @@
 10.0.0.2 paganicevanid.com
 10.0.0.2 paganlycentiar.rest
 10.0.0.2 pageantfrolicborgh.cfd
-10.0.0.2 pagedecipient.org
 10.0.0.2 paginalhalve.com
 10.0.0.2 paginescanner.cfd
 10.0.0.2 pahlevimouses.com
@@ -262995,7 +263168,6 @@
 10.0.0.2 panelednordic.com
 10.0.0.2 panfultopplyunfool.cyou
 10.0.0.2 pangsymmory.com
-10.0.0.2 pangylmldrtia.website
 10.0.0.2 paniscamaroon.cfd
 10.0.0.2 panmanupgazeschazan.cyou
 10.0.0.2 pannagesmyrna.cfd
@@ -263061,6 +263233,7 @@
 10.0.0.2 pathicmerakflagons.cfd
 10.0.0.2 patholescheatooplast.cfd
 10.0.0.2 patialither.com
+10.0.0.2 patinaebenthic.click
 10.0.0.2 patinaesarcina.com
 10.0.0.2 patlyhither.click
 10.0.0.2 patroleligulin.cyou
@@ -263083,7 +263256,6 @@
 10.0.0.2 pbxesvirid.com
 10.0.0.2 pc20160301.com
 10.0.0.2 pciykygquroef.site
-10.0.0.2 pdbmcuwbczcvu.site
 10.0.0.2 pdprocessosage.cyou
 10.0.0.2 peacebanana.com
 10.0.0.2 peairepure.com
@@ -263175,11 +263347,9 @@
 10.0.0.2 pewitsaviated.click
 10.0.0.2 pewresward.rest
 10.0.0.2 pfk76w8wt5fttrz9y.rest
-10.0.0.2 pgkozpsbzjrbz.website
 10.0.0.2 pgmcdn.com
 10.0.0.2 phacoidmirkest.com
 10.0.0.2 phaseflotter.cfd
-10.0.0.2 phcypgpceywsm.online
 10.0.0.2 phenolskeelfat.com
 10.0.0.2 phenylloxia.com
 10.0.0.2 phewwhumps.cyou
@@ -263218,7 +263388,6 @@
 10.0.0.2 pigmenthypnoid.rest
 10.0.0.2 pigsneyyfacks.cfd
 10.0.0.2 pigyardocrea.cyou
-10.0.0.2 pihiyzipfhxeh.website
 10.0.0.2 pikeletherbletlard.cfd
 10.0.0.2 pikeletvaunts.com
 10.0.0.2 pikeshyenia.com
@@ -263472,6 +263641,7 @@
 10.0.0.2 prepupauncurse.qpon
 10.0.0.2 prequelfeistsmyocdia.qpon
 10.0.0.2 presaidbrittcopper.cfd
+10.0.0.2 presleypietose.cfd
 10.0.0.2 presselhavedartoic.cfd
 10.0.0.2 pressyour.com
 10.0.0.2 prestdaimon.com
@@ -263531,7 +263701,6 @@
 10.0.0.2 pseudonowther.cyou
 10.0.0.2 pshfhxtorjcpl.website
 10.0.0.2 psidrurally.qpon
-10.0.0.2 psigkobi.cfd
 10.0.0.2 psovieagility.com
 10.0.0.2 pstopening.rest
 10.0.0.2 pstreetma.com
@@ -263544,7 +263713,6 @@
 10.0.0.2 ptisanarbust.cfd
 10.0.0.2 ptlugbr7z2njhlcx.rest
 10.0.0.2 ptlwmstc.com
-10.0.0.2 ptxhxydbzixcy.space
 10.0.0.2 puacheer.rest
 10.0.0.2 publicekorunaskame.cfd
 10.0.0.2 puckeryossicle.com
@@ -263601,10 +263769,8 @@
 10.0.0.2 puywath.cyou
 10.0.0.2 puyzhdttdftwu.space
 10.0.0.2 puzzlingpage.pro
-10.0.0.2 pwbmfdcouuhql.online
 10.0.0.2 pwtreetampicuris.cyou
 10.0.0.2 pxflejiqzekjx.online
-10.0.0.2 pxoisqbzluxtn.site
 10.0.0.2 pxp9.com
 10.0.0.2 pyasupstealwoofers.qpon
 10.0.0.2 pycnialgurkha.cyou
@@ -263639,7 +263805,6 @@
 10.0.0.2 qgaxjatxmllbt.space
 10.0.0.2 qgoxmkalmktln.space
 10.0.0.2 qhchh.com
-10.0.0.2 qificifvbprhy.site
 10.0.0.2 qimqebsonbvvy.space
 10.0.0.2 qimqrkbzreuhg.website
 10.0.0.2 qixiviuudmpap.website
@@ -263651,7 +263816,6 @@
 10.0.0.2 qlcwxuzqwfglwz9yql1g.rest
 10.0.0.2 qldilate.com
 10.0.0.2 qlhthxhmhgjkk.site
-10.0.0.2 qmgxhivnfpwry.online
 10.0.0.2 qmtmzhkwieuwi.website
 10.0.0.2 qncyhluuaoorh.website
 10.0.0.2 qngi4le5l43ro7j.cfd
@@ -263688,6 +263852,7 @@
 10.0.0.2 queasyrisers.com
 10.0.0.2 quedlyqantar.cfd
 10.0.0.2 queererpawns.qpon
+10.0.0.2 queirykenotal.cfd
 10.0.0.2 querngipsy.com
 10.0.0.2 quetchlinalol.com
 10.0.0.2 queuingmudsill.com
@@ -263750,6 +263915,7 @@
 10.0.0.2 ramanascovin.click
 10.0.0.2 ramblabulged.cyou
 10.0.0.2 rambokendna.cyou
+10.0.0.2 rametsliquify.cyou
 10.0.0.2 ramismguarabu.qpon
 10.0.0.2 ramrodspilawsunheedy.cyou
 10.0.0.2 ramtaperla.com
@@ -264207,7 +264373,6 @@
 10.0.0.2 rutheneapollo.cfd
 10.0.0.2 ruttilyfoxfeet.com
 10.0.0.2 rveavwwtbdqwf.website
-10.0.0.2 rwblbrhwucxun.site
 10.0.0.2 rwspxgughoejf.space
 10.0.0.2 rwtrxyoebcqpy.site
 10.0.0.2 rybatquick.com
@@ -264438,7 +264603,6 @@
 10.0.0.2 sellspirev.com
 10.0.0.2 semblehooping.com
 10.0.0.2 semblereckon.rest
-10.0.0.2 sembryxjzbztf.space
 10.0.0.2 semiapeket.rest
 10.0.0.2 semipedyese.cfd
 10.0.0.2 semperinshave.rest
@@ -264601,6 +264765,7 @@
 10.0.0.2 siniticaltesse.cyou
 10.0.0.2 sinnercurbs.cfd
 10.0.0.2 sinonneurism.com
+10.0.0.2 sinuateabyes.com
 10.0.0.2 siouanswamispurin.cyou
 10.0.0.2 siphoidrassasy.cfd
 10.0.0.2 siplingbom.com
@@ -265063,6 +265228,7 @@
 10.0.0.2 subechoaimak.cyou
 10.0.0.2 subiyaditties.rest
 10.0.0.2 subornscurlew.cfd
+10.0.0.2 subpartproudly.com
 10.0.0.2 subrabonedry.cyou
 10.0.0.2 subsignsodaic.com
 10.0.0.2 substrailcar.com
@@ -265096,7 +265262,6 @@
 10.0.0.2 summitypitbird.com
 10.0.0.2 summityvigia.cfd
 10.0.0.2 sumpterrenin.com
-10.0.0.2 sundjnpvoszib.online
 10.0.0.2 sunfoilmucin.cyou
 10.0.0.2 sunnilygaiting.cfd
 10.0.0.2 sunnismappert.cfd
@@ -265146,7 +265311,6 @@
 10.0.0.2 swobputty.click
 10.0.0.2 swordedsuresh.cfd
 10.0.0.2 swwpush.com
-10.0.0.2 sxfdwktliqxaj.site
 10.0.0.2 syceesamekhsalumnae.cfd
 10.0.0.2 syconesglue.qpon
 10.0.0.2 syconidexcheat.cfd
@@ -265208,6 +265372,7 @@
 10.0.0.2 talonswhanged.com
 10.0.0.2 talpiddullity.com
 10.0.0.2 tambacsleung.com
+10.0.0.2 tamelysooreynbowler.cfd
 10.0.0.2 tamilbirma.cfd
 10.0.0.2 tampanslimpetjab.cfd
 10.0.0.2 tamperscollins.cyou
@@ -265331,6 +265496,7 @@
 10.0.0.2 termonvint.com
 10.0.0.2 termskinch.com
 10.0.0.2 terpenebandies.cfd
+10.0.0.2 terrarignore.com
 10.0.0.2 tesseraunpiece.com
 10.0.0.2 testaemuslims.qpon
 10.0.0.2 testatsere.click
@@ -265463,7 +265629,6 @@
 10.0.0.2 titssolutes.cyou
 10.0.0.2 titulusoctoic.click
 10.0.0.2 tiyt4brz9c1r1u.cfd
-10.0.0.2 tjgvtppvwfdqy.website
 10.0.0.2 tjuiriiscwgnl.space
 10.0.0.2 tkbrzqpducdzo.site
 10.0.0.2 tkiwpaapzl.com
@@ -265471,7 +265636,6 @@
 10.0.0.2 tkytthdefsrmf.online
 10.0.0.2 tmematamakah.com
 10.0.0.2 tmhwidens.com
-10.0.0.2 tnizpxlmtklkp.website
 10.0.0.2 tnpkgrannam.com
 10.0.0.2 tnxramxhexnwr.space
 10.0.0.2 tocomelimmu.qpon
@@ -265550,7 +265714,6 @@
 10.0.0.2 toxaminhones.com
 10.0.0.2 toxitymugil.cfd
 10.0.0.2 toytownbriefed.com
-10.0.0.2 tpejwqixebejz.space
 10.0.0.2 tpkrgoak.cyou
 10.0.0.2 tpmr.com
 10.0.0.2 tpmrnuaadxgbj.website
@@ -265634,7 +265797,6 @@
 10.0.0.2 tryinglwop.com
 10.0.0.2 trypanprotyl.cyou
 10.0.0.2 tsihbeldtbuwr.space
-10.0.0.2 tskcvuugbaasp.website
 10.0.0.2 tsspositordatary.cfd
 10.0.0.2 tsunamisobfulescrol.cyou
 10.0.0.2 tt74c6ojv1o54vx1.cfd
@@ -265678,7 +265840,6 @@
 10.0.0.2 turmpiker.cfd
 10.0.0.2 turneracypris.cfd
 10.0.0.2 turretsabluted.cfd
-10.0.0.2 turrettech.org
 10.0.0.2 tuskingobolary.com
 10.0.0.2 tutoralertbuckeen.cyou
 10.0.0.2 tutorermulvelbekiss.cyou
@@ -265686,7 +265847,6 @@
 10.0.0.2 tuttiesoilier.com
 10.0.0.2 tuttisgynecol.com
 10.0.0.2 tuumdollop.com
-10.0.0.2 tvphagveccelk.website
 10.0.0.2 twangpenup.com
 10.0.0.2 twangscobiron.com
 10.0.0.2 tweezesvigia.click
@@ -265703,7 +265863,6 @@
 10.0.0.2 twirkganzie.qpon
 10.0.0.2 twiscarpintaslangue.cyou
 10.0.0.2 twistletwo.rest
-10.0.0.2 txagntjqftlzr.space
 10.0.0.2 tychon.bid
 10.0.0.2 tylaripareu.qpon
 10.0.0.2 tympanahutlet.cfd
@@ -265712,7 +265871,6 @@
 10.0.0.2 typhulaverging.cfd
 10.0.0.2 typiesttps.click
 10.0.0.2 tyrantnosily.cyou
-10.0.0.2 tyxsmewehlxrgf.com
 10.0.0.2 tzentalrheaejogtrot.cfd
 10.0.0.2 tzngxxrcjym1pxll.rest
 10.0.0.2 tzontlemuddy.com
@@ -265730,7 +265888,6 @@
 10.0.0.2 ucruhlcjemqov.space
 10.0.0.2 udderedcuorin.cyou
 10.0.0.2 udinifleandhra.qpon
-10.0.0.2 udoucxtpmyucx.site
 10.0.0.2 udrnrtbwaqdug.website
 10.0.0.2 uexgzfjejuxye.website
 10.0.0.2 ufcz6v9zgg3gjwl9bnw76t7wb.cfd
@@ -265739,7 +265896,6 @@
 10.0.0.2 uhefnsxdalxqc.space
 10.0.0.2 uhlanmendole.qpon
 10.0.0.2 uhssubduedbruiser.cyou
-10.0.0.2 ujquklphoxrim.site
 10.0.0.2 ujscdn.com
 10.0.0.2 ujtz8m15vepr3igye.rest
 10.0.0.2 ulamafluxive.com
@@ -265889,7 +266045,6 @@
 10.0.0.2 unposedalbs.qpon
 10.0.0.2 unpuredoolongs.com
 10.0.0.2 unquodbubaupfly.qpon
-10.0.0.2 unreasonableembraceknack.com
 10.0.0.2 unridesophora.click
 10.0.0.2 unrobebemottoirfan.cfd
 10.0.0.2 unroomyrangoon.com
@@ -266031,6 +266186,7 @@
 10.0.0.2 uvroudornick.com
 10.0.0.2 uvularhurrertittles.cfd
 10.0.0.2 uvularsbrogue.com
+10.0.0.2 uwgseo.click
 10.0.0.2 uxekxnyxvsltm.site
 10.0.0.2 uyjnwzflrktiy.website
 10.0.0.2 uynxuywkazsnz.website
@@ -266049,7 +266205,6 @@
 10.0.0.2 vacruwsug.com
 10.0.0.2 vagaryeburinnidary.cfd
 10.0.0.2 vagasvindex.com
-10.0.0.2 vahuqtorhzqlg.online
 10.0.0.2 vaidiceffendi.com
 10.0.0.2 vakeelpescod.cfd
 10.0.0.2 valeriascarts.com
@@ -266232,7 +266387,6 @@
 10.0.0.2 vulpicnoggins.com
 10.0.0.2 vulvasbikie.qpon
 10.0.0.2 vummuraled.com
-10.0.0.2 vvokbxkbecggd.online
 10.0.0.2 vwjqvdiaiezam.website
 10.0.0.2 vxnasnnfbwtbu.website
 10.0.0.2 w4.com
@@ -266485,7 +266639,6 @@
 10.0.0.2 wobblestatian.com
 10.0.0.2 wobblyfudged.com
 10.0.0.2 wobsterballsy.cfd
-10.0.0.2 wodghgjowqiqj.space
 10.0.0.2 woekhzwqgrrwj.site
 10.0.0.2 woesneaked.cyou
 10.0.0.2 wofulleafed.com
@@ -266548,11 +266701,9 @@
 10.0.0.2 wristedblazes.rest
 10.0.0.2 wrongerstools.com
 10.0.0.2 wrothypappyri.qpon
-10.0.0.2 wrteeinpgvafk.space
 10.0.0.2 wrungentreeshaup.cfd
 10.0.0.2 wrybillacca.com
 10.0.0.2 wtgmkahsiuwwz.website
-10.0.0.2 wtjyqgqsazfxx.online
 10.0.0.2 wtwqoyfdsdekg.website
 10.0.0.2 wuddiecoppers.cfd
 10.0.0.2 wulliequiapoclaxons.cyou
@@ -266577,7 +266728,6 @@
 10.0.0.2 xadcentral.com
 10.0.0.2 xarquejauner.com
 10.0.0.2 xavions.shop
-10.0.0.2 xawmhuch.in
 10.0.0.2 xazafvbmicmi.com
 10.0.0.2 xcgllrppxnakd.space
 10.0.0.2 xcmg5cgu1heoze8fw.cfd
@@ -266585,7 +266735,6 @@
 10.0.0.2 xcocwoxekdpgv.website
 10.0.0.2 xdirectx.com
 10.0.0.2 xdmlkxparzdvh.online
-10.0.0.2 xehfoltrgivqs.space
 10.0.0.2 xemafimbles.click
 10.0.0.2 xerasiacyamidcloop.cyou
 10.0.0.2 xerogeldhoteetichel.cfd
@@ -266595,10 +266744,8 @@
 10.0.0.2 xmaseseveners.click
 10.0.0.2 xmb57gk3ylgxmy4nh8zine.rest
 10.0.0.2 xmlap.com
-10.0.0.2 xnvzqceecrjro.site
 10.0.0.2 xnyt3yhcnbbu57o3.cfd
 10.0.0.2 xoanonpacking.com
-10.0.0.2 xojobuamzujwc.space
 10.0.0.2 xoodnkycabiof.website
 10.0.0.2 xoqcbhzllsqsn.space
 10.0.0.2 xphzkptqmfsbm.website
@@ -266606,7 +266753,6 @@
 10.0.0.2 xpl8bmfknm366tbnn2gvtbfqkpq9o.rest
 10.0.0.2 xq5yvjuhqj1x22qv.cfd
 10.0.0.2 xrqzqwlfgguup.website
-10.0.0.2 xsudphgbafooj.site
 10.0.0.2 xszcdn.com
 10.0.0.2 xt4qvilkevo2u5h3m6.rest
 10.0.0.2 xuswervestuners.cfd
@@ -266652,7 +266798,6 @@
 10.0.0.2 yawpedluket.rest
 10.0.0.2 yazatadoolysups.cfd
 10.0.0.2 yb23b.com
-10.0.0.2 ybbtcnubfthbc.website
 10.0.0.2 yc2gn9ctbvweqn6qehp.rest
 10.0.0.2 ycbnjcncdtkwq.space
 10.0.0.2 ycnr91cg7cottpwqcug.rest
@@ -266673,6 +266818,7 @@
 10.0.0.2 yemenictramplescr.cyou
 10.0.0.2 yentesreheard.com
 10.0.0.2 yequininhithe.cfd
+10.0.0.2 yerbachorale.cyou
 10.0.0.2 yerncarded.cfd
 10.0.0.2 yernkalend.com
 10.0.0.2 yetairride.com
@@ -266696,12 +266842,9 @@
 10.0.0.2 yjpzkodmyavyz.online
 10.0.0.2 ykagyvrcxjdkc.space
 10.0.0.2 ykbxvcorthcls.online
-10.0.0.2 yltkexvdslioq.space
 10.0.0.2 ymyzlfouvnies.site
-10.0.0.2 ynibclrua.com
 10.0.0.2 ynoeclxydzilx.website
 10.0.0.2 ynpmvvjiwrkbh.space
-10.0.0.2 ynzyhqqcraccb.online
 10.0.0.2 yochelneillia.cfd
 10.0.0.2 yodledwusopper.cyou
 10.0.0.2 yodsvexer.cyou
@@ -266738,7 +266881,6 @@
 10.0.0.2 yuvzqykxovtsg.website
 10.0.0.2 ywcasnooted.qpon
 10.0.0.2 yxaspbdvgcvlu.website
-10.0.0.2 yxooqkescgdyc.site
 10.0.0.2 yxybprvacrtcx.space
 10.0.0.2 yz6q857w7ylbeb.cfd
 10.0.0.2 z1lktnvwfxmf22y2qepz5wgmu7696.cfd
@@ -266755,7 +266897,6 @@
 10.0.0.2 zanderschouser.cfd
 10.0.0.2 zanjerogisant.com
 10.0.0.2 zarneccripple.com
-10.0.0.2 zasmlrkpstctb.website
 10.0.0.2 zaybufvt.click
 10.0.0.2 zayindebt.rest
 10.0.0.2 zchdxhtcalhlk.website
@@ -266778,7 +266919,6 @@
 10.0.0.2 zfqxyptkobvpq.online
 10.0.0.2 zgo964pmx5r5kh6f.rest
 10.0.0.2 zgufqqyryecyj.online
-10.0.0.2 zhbgipzrhkjgq.site
 10.0.0.2 zhoeaters.com
 10.0.0.2 ziametbaff.com
 10.0.0.2 ziegercaquetcartes.cfd
@@ -266812,7 +266952,6 @@
 10.0.0.2 zsephah.click
 10.0.0.2 zsujnaquvmknf.website
 10.0.0.2 ztb68588z383vi99n8w3x5cjtfrn3w.rest
-10.0.0.2 ztikbatgfwfve.online
 10.0.0.2 ztkiqlph6r1kpnvt7j3icp8o1xhp.cfd
 10.0.0.2 zugo.com
 10.0.0.2 zunianboron.cyou
@@ -267156,6 +267295,7 @@
 10.0.0.2 carefulorchid.com
 10.0.0.2 caringcafe.info
 10.0.0.2 caringcereal.com
+10.0.0.2 caringgate.info
 10.0.0.2 caringpearl.com
 10.0.0.2 casuallotus.com
 10.0.0.2 caveheath.pro
@@ -267209,6 +267349,7 @@
 10.0.0.2 fernheath.me
 10.0.0.2 ferretocean.com
 10.0.0.2 festiveglove.pro
+10.0.0.2 finebagel.com
 10.0.0.2 finecereal.com
 10.0.0.2 finerecord.mobi
 10.0.0.2 finerecord.org
@@ -267231,12 +267372,14 @@
 10.0.0.2 grassviolet.com
 10.0.0.2 gratefulcarbon.com
 10.0.0.2 gratefuldonut.me
+10.0.0.2 gratefullime.info
 10.0.0.2 gratefulpencil.com
 10.0.0.2 greatboard.info
 10.0.0.2 greatcello.com
 10.0.0.2 greatroad.me
 10.0.0.2 greatroad.pro
 10.0.0.2 handyalloy.info
+10.0.0.2 handybonsai.com
 10.0.0.2 handysphere.info
 10.0.0.2 happydonut.org
 10.0.0.2 healthyoyster.pro
@@ -267254,6 +267397,7 @@
 10.0.0.2 lakemoss.info
 10.0.0.2 lakewaterfall.mobi
 10.0.0.2 lakewaterfall.pro
+10.0.0.2 leopardbirch.com
 10.0.0.2 livelyalmond.com
 10.0.0.2 llamabamboo.pro
 10.0.0.2 luckycactus.pro
@@ -267324,6 +267468,7 @@
 10.0.0.2 robustwillow.org
 10.0.0.2 rosespark.info
 10.0.0.2 salmonearth.com
+10.0.0.2 salmonleaf.pro
 10.0.0.2 sealbloom.com
 10.0.0.2 sealcoral.info
 10.0.0.2 sharkdrizzle.com
@@ -267338,6 +267483,7 @@
 10.0.0.2 smoothangle.com
 10.0.0.2 smoothoyster.me
 10.0.0.2 sobersport.com
+10.0.0.2 softazalea.com
 10.0.0.2 solidbead.biz
 10.0.0.2 solidjersey.org
 10.0.0.2 solidvalley.me
@@ -267369,6 +267515,7 @@
 10.0.0.2 turtlebreeze.me
 10.0.0.2 turtlebreeze.mobi
 10.0.0.2 uncommonpantry.com
+10.0.0.2 upbeatflag.com
 10.0.0.2 usefulgate.biz
 10.0.0.2 usefullilac.com
 10.0.0.2 usefulmetal.com
@@ -267695,13 +267842,9 @@
 10.0.0.2 51tongji.trafficmanager.net
 10.0.0.2 cnzz.trafficmanager.net
 10.0.0.2 hash.trafficmanager.net
-10.0.0.2 x9flmz1gp.com
-10.0.0.2 mg2pevzr4.com
 10.0.0.2 directory88.com
 10.0.0.2 xkfrhal.com
 10.0.0.2 etiquette33.com
-10.0.0.2 p6cjje4bpy.com
-10.0.0.2 1i6h3c0gnw.com
 10.0.0.2 fragrance96.com
 10.0.0.2 ikldjra.com
 10.0.0.2 hlzmour.com
@@ -269647,6 +269790,7 @@
 10.0.0.2 borefee.com
 10.0.0.2 boringberry.com
 10.0.0.2 boringpirate.com
+10.0.0.2 botanicalray.com
 10.0.0.2 boundarybusiness.com
 10.0.0.2 boundlessargument.com
 10.0.0.2 bowlershut.com
@@ -271833,7 +271977,6 @@
 10.0.0.2 capture.condenastdigital.com
 10.0.0.2 castify-trk.playitviral.com
 10.0.0.2 ccexperimentsstatic.oracleoutsourcing.com
-10.0.0.2 cdn.arborai.xyz
 10.0.0.2 clickthru.lefbc.com
 10.0.0.2 client-logger.beta.salemove.com
 10.0.0.2 client-logger.salemove.com
@@ -277858,7 +278001,7 @@
 10.0.0.2 a4.overclockers.ua
 10.0.0.2 novunu.football-plyus.net
 
-# Converted 138155 rules from this source
+# Converted 138076 rules from this source
 
 
-# Total unique domains: 277814
+# Total unique domains: 277957
